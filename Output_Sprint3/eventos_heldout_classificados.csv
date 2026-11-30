@@ -1,0 +1,41 @@
+evento_id,texto,categoria_real,categoria_predita
+HOLD-3000,"Time de manutenção trocou peça quebrada às pressas no motor MT-089, após parada súbita da linha.",manutencao_corretiva,manutencao_corretiva
+HOLD-3001,Foi preciso desligar o motor MT-017 e reparar o fio queimado que causou a interrupção.,manutencao_corretiva,manutencao_corretiva
+HOLD-3002,Motor MT-042 voltou a funcionar depois do conserto do componente que havia falhado durante o turno.,manutencao_corretiva,manutencao_corretiva
+HOLD-3003,"Mecânico refez a solda da base do MT-023, que tinha trincado e derrubado a produção.",manutencao_corretiva,manutencao_corretiva
+HOLD-3004,Rebobinagem do estator do MT-056 concluída depois da queima ocorrida ontem à noite.,manutencao_corretiva,manutencao_corretiva
+HOLD-3005,Chamado aberto às 3h: ventoinha do MT-089 quebrou e foi substituída pela equipe de plantão.,manutencao_corretiva,manutencao_corretiva
+HOLD-3006,Linha 3 ficou parada duas horas até a troca do acoplamento danificado do MT-042.,manutencao_corretiva,manutencao_corretiva
+HOLD-3007,"Após a pane, o eletricista substituiu o contator avariado que alimenta o MT-017.",manutencao_corretiva,manutencao_corretiva
+HOLD-3008,"Motor MT-056 passou pela manutenção de rotina do mês, sem nada fora do esperado.",manutencao_preventiva,manutencao_preventiva
+HOLD-3009,"Conforme calendário, foi feita a troca de óleo e verificação geral do motor MT-023.",manutencao_preventiva,manutencao_preventiva
+HOLD-3010,"Time técnico fez a vistoria mensal agendada no motor MT-089, tudo dentro do esperado.",manutencao_preventiva,manutencao_preventiva
+HOLD-3011,Reengraxamento dos mancais do MT-042 feito na data prevista pela ordem de serviço planejada.,manutencao_preventiva,manutencao_preventiva
+HOLD-3012,"Medição semestral de resistência de isolamento do MT-017 registrada no sistema, valor adequado.",manutencao_preventiva,anomalia_eletrica
+HOLD-3013,"Aproveitando a parada programada, a equipe reapertou as conexões da caixa de ligação do MT-056.",manutencao_preventiva,manutencao_corretiva
+HOLD-3014,Termografia periódica do painel do MT-023 executada conforme a rotina do setor de confiabilidade.,manutencao_preventiva,manutencao_preventiva
+HOLD-3015,"Análise de vibração agendada do MT-089 feita hoje, apenas para registro do histórico.",manutencao_preventiva,manutencao_preventiva
+HOLD-3016,Painel acusou oscilação estranha de voltagem no motor MT-017 durante o turno da tarde.,anomalia_eletrica,anomalia_eletrica
+HOLD-3017,Motor MT-023 disparou o alarme de sobrecarga no quadro elétrico por duas vezes hoje.,anomalia_eletrica,anomalia_eletrica
+HOLD-3018,"Foi notado curto momentâneo na fiação próxima ao motor MT-056, sem causar parada.",anomalia_eletrica,manutencao_corretiva
+HOLD-3019,Amperímetro mostrou uma das fases do MT-042 bem mais carregada que as outras duas.,anomalia_eletrica,anomalia_eletrica
+HOLD-3020,Relé térmico do MT-089 atuou sem motivo aparente no início da produção.,anomalia_eletrica,anomalia_eletrica
+HOLD-3021,Megômetro indicou isolamento baixo no bobinado do MT-017 após a lavagem da área.,anomalia_eletrica,manutencao_corretiva
+HOLD-3022,"Consumo em amperes do MT-056 subiu de repente, mesmo com a carga da esteira constante.",anomalia_eletrica,anomalia_eletrica
+HOLD-3023,Faíscas observadas nos bornes de ligação do MT-023 durante a partida.,anomalia_eletrica,anomalia_eletrica
+HOLD-3024,Motor MT-089 começou a tremer mais do que o normal durante a operação contínua.,anomalia_mecanica,operacao_normal
+HOLD-3025,Percebido barulho estranho vindo do eixo do motor MT-042 durante a inspeção visual.,anomalia_mecanica,anomalia_mecanica
+HOLD-3026,Motor MT-017 apresentou folga perceptível na base de sustentação nesta semana.,anomalia_mecanica,anomalia_mecanica
+HOLD-3027,Operador relatou chiado metálico no mancal traseiro do MT-056.,anomalia_mecanica,anomalia_mecanica
+HOLD-3028,"Polia do MT-023 está batendo, indicando possível empeno do eixo.",anomalia_mecanica,anomalia_mecanica
+HOLD-3029,Coletor de dados mostrou picos de aceleração no mancal dianteiro do MT-089.,anomalia_mecanica,anomalia_mecanica
+HOLD-3030,Parafusos do pé do MT-042 afrouxaram e a carcaça está balançando.,anomalia_mecanica,anomalia_mecanica
+HOLD-3031,Correia do MT-017 está patinando e fazendo ruído agudo na partida.,anomalia_mecanica,anomalia_mecanica
+HOLD-3032,"Tudo certo com o motor MT-023, funcionando normalmente sem nenhum alerta no turno.",operacao_normal,operacao_normal
+HOLD-3033,Motor MT-056 seguiu produzindo sem qualquer problema reportado pelos operadores.,operacao_normal,operacao_normal
+HOLD-3034,Nenhum evento fora do comum foi registrado no motor MT-042 durante o dia de hoje.,operacao_normal,operacao_normal
+HOLD-3035,MT-089 rodou o turno da noite inteiro com leituras dentro do esperado.,operacao_normal,operacao_normal
+HOLD-3036,Produção da Linha 1 seguiu sem paradas e o MT-017 não gerou nenhum aviso.,operacao_normal,operacao_normal
+HOLD-3037,Indicadores do MT-023 permaneceram verdes no supervisório durante toda a semana.,operacao_normal,operacao_normal
+HOLD-3038,Sem registros a reportar para o MT-056 neste turno.,operacao_normal,operacao_normal
+HOLD-3039,"Motor MT-042 trabalhou em regime contínuo, com temperatura e corrente estáveis.",operacao_normal,operacao_normal

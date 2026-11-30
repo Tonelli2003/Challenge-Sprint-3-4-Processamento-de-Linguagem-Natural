@@ -1,0 +1,124 @@
+{
+  "classificador_modelo_final": "ensemble (supervisionado α=0.7 + semântico spaCy 1-α)",
+  "classificador_comparacao_heldout": [
+    {
+      "abordagem": "2. semântico (spaCy)",
+      "f1_macro_heldout": 0.775,
+      "acuracia_heldout": 0.775
+    },
+    {
+      "abordagem": "3. supervisionado",
+      "f1_macro_heldout": 0.77,
+      "acuracia_heldout": 0.775
+    },
+    {
+      "abordagem": "4. ensemble (final)",
+      "f1_macro_heldout": 0.875,
+      "acuracia_heldout": 0.875
+    }
+  ],
+  "classificador_f1_por_categoria_heldout": {
+    "manutencao_corretiva": 0.842,
+    "manutencao_preventiva": 0.857,
+    "anomalia_eletrica": 0.8,
+    "anomalia_mecanica": 0.933,
+    "operacao_normal": 0.941
+  },
+  "classificador_f1_macro_demonstracao": 1.0,
+  "classificador_grade_cv": [
+    {
+      "peso_vetor": 2.0,
+      "alpha_supervisionado": 0.7,
+      "f1_macro_cv": 0.924
+    },
+    {
+      "peso_vetor": 1.0,
+      "alpha_supervisionado": 0.7,
+      "f1_macro_cv": 0.893
+    },
+    {
+      "peso_vetor": 1.0,
+      "alpha_supervisionado": 0.5,
+      "f1_macro_cv": 0.882
+    },
+    {
+      "peso_vetor": 2.0,
+      "alpha_supervisionado": 0.5,
+      "f1_macro_cv": 0.882
+    },
+    {
+      "peso_vetor": 2.0,
+      "alpha_supervisionado": 1.0,
+      "f1_macro_cv": 0.862
+    },
+    {
+      "peso_vetor": 1.0,
+      "alpha_supervisionado": 1.0,
+      "f1_macro_cv": 0.831
+    }
+  ],
+  "rouge_alertas_medias": {
+    "rouge1_f1": 0.615,
+    "rouge2_f1": 0.41,
+    "rougeL_f1": 0.543
+  },
+  "rouge_alertas_por_nivel": {
+    "critico": {
+      "rouge1_f1": 0.62,
+      "rouge2_f1": 0.396,
+      "rougeL_f1": 0.572
+    },
+    "leve": {
+      "rouge1_f1": 0.612,
+      "rouge2_f1": 0.421,
+      "rougeL_f1": 0.53
+    },
+    "moderado": {
+      "rouge1_f1": 0.614,
+      "rouge2_f1": 0.413,
+      "rougeL_f1": 0.528
+    }
+  },
+  "checklist_automatico_pct": {
+    "precisao_motor": 100.0,
+    "precisao_sensor": 100.0,
+    "precisao_direcao": 100.0,
+    "precisao_magnitude": 100.0,
+    "precisao_valor_atual": 100.0,
+    "precisao_janela": 100.0,
+    "precisao_timestamp": 100.0,
+    "clareza_frases_curtas": 100.0,
+    "clareza_sem_jargao_interno": 100.0,
+    "utilidade_recomendacao": 100.0,
+    "utilidade_horizonte_coerente": 100.0
+  },
+  "avaliacao_manual_medias": {
+    "clareza": 4.93,
+    "precisao": 5.0,
+    "utilidade": 4.53,
+    "media": 4.82
+  },
+  "relatorio_verificacao": [
+    {
+      "relatorio": "semanal",
+      "afirmacoes": 45,
+      "com_fonte_%": 100.0,
+      "ids_citados": 55,
+      "ids_inexistentes": 0,
+      "contagens_consistentes": true
+    },
+    {
+      "relatorio": "diário",
+      "afirmacoes": 20,
+      "com_fonte_%": 100.0,
+      "ids_citados": 12,
+      "ids_inexistentes": 0,
+      "contagens_consistentes": true
+    }
+  ],
+  "rouge_relatorio_recomendacoes": {
+    "rouge1": 0.597,
+    "rouge2": 0.296,
+    "rougeL": 0.542
+  }
+}

@@ -1,0 +1,6 @@
+configuracao,context_precision,hit@1,hit@4,mrr,recall_secoes
+só denso (FAISS),0.404,0.263,0.632,0.404,0.553
+só BM25,0.86,0.789,0.947,0.86,0.868
+híbrido,0.904,0.842,1.0,0.912,0.895
+híbrido + re-ranking (final),0.908,0.842,1.0,0.912,0.895
+híbrido + re-ranking + expansão (glossário),0.93,0.895,1.0,0.939,0.868

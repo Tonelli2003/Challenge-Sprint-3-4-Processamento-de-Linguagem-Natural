@@ -1,0 +1,46 @@
+cenario,pergunta,consulta_busca,resposta,confianca,nivel_geracao
+anomalia_eletrica,O que pode estar causando esse aumento de corrente?,O que pode estar causando esse aumento de corrente?,"[Estado considerado: alerta crítico de corrente elétrica no MT-042, 70,5 A (ALT-DEMO-E)]
+Causa: sobrecarga temporária por aumento de ritmo da prensa. Uma fase fica sem corrente enquanto as outras passam a absorver toda a potência e conduzir corrente demasiadamente elevada; o escorregamento chega quase a duplicar.
+
+Fontes: [ficha_manutencao_MT042.txt — 4. HISTÓRICO DE MANUTENÇÃO (SIMULADO)]; [manual_weg_motores_inducao.txt — 6.1.2. DANOS CAUSADOS AO ENROLAMENTO]
+Confiança: Alta",Alta,fallback_extrativo
+anomalia_eletrica,Posso religar o motor depois de rearmar a proteção?,O que pode estar causando esse aumento de corrente? Posso religar o motor depois de rearmar a proteção?,"[Estado considerado: alerta crítico de corrente elétrica no MT-042, 70,5 A (ALT-DEMO-E)]
+Nos circuitos de motores há, em princípio, dois tipos de proteção: a proteção dos motores contra sobrecarga/rotor bloqueado e a proteção dos circuitos contra curto circuito. Na maioria das vezes, o defeito se deve à ausência de chave de proteção ou a uma regulagem excessivamente alta dessa chave.
+
+Fontes: [manual_weg_motores_inducao.txt — 3.2.6. PROTEÇÃO DOS MOTORES]; [manual_weg_motores_inducao.txt — 6.1.2. DANOS CAUSADOS AO ENROLAMENTO]
+Confiança: Alta",Alta,fallback_extrativo
+anomalia_eletrica,Que proteção térmica deveria estar ajustada para esse motor?,Posso religar o motor depois de rearmar a proteção? Que proteção térmica deveria estar ajustada para esse motor?,"[Estado considerado: alerta crítico de corrente elétrica no MT-042, 70,5 A (ALT-DEMO-E)]
+Nos circuitos de motores há, em princípio, dois tipos de proteção: a proteção dos motores contra sobrecarga/rotor bloqueado e a proteção dos circuitos contra curto circuito. Antes da partida inicial ou após longo tempo sem operação, verificar: motor limpo e sem materiais de embalagem; tensão e frequência compatíveis com a rede; conexões do acoplamento apertadas e engraxadas; motor alinhado; rolamentos lubrificados; bornes conectados; cabos de proteção térmica e aterramento conectados; resistência de isolamento dentro do valor prescrito; área de trabalho livre de ferramentas; parafusos apertados; motor gira sem ruídos estranhos em vazio; ventilação OK.
+
+Fontes: [manual_weg_motores_inducao.txt — 3.2.6. PROTEÇÃO DOS MOTORES]; [manual_weg_motores_inducao.txt — 3.3.1. EXAME PRELIMINAR]
+Confiança: Alta",Alta,fallback_extrativo
+anomalia_mecanica,Essa vibração pode ser desalinhamento com a prensa?,Essa vibração pode ser desalinhamento com a prensa?,"[Estado considerado: alerta moderado de vibracao rms no MT-042, 4,0 mm/s (ALT-DEMO-M)]
+Inspeção identificou leve desalinhamento com a prensa hidráulica acionada. Reaperto de parafusos de fixação e caixa de ligação: mensal (em vez de trimestral, dado o regime de vibração da prensa).
+
+Fontes: [ficha_manutencao_MT042.txt — 4. HISTÓRICO DE MANUTENÇÃO (SIMULADO)]; [ficha_manutencao_MT042.txt — 3. PLANO DE MANUTENÇÃO PREVENTIVA ESPECÍFICO DO MT-042]
+Confiança: Alta",Alta,fallback_extrativo
+anomalia_mecanica,Qual a tolerância de alinhamento que devo conferir?,Essa vibração pode ser desalinhamento com a prensa? Qual a tolerância de alinhamento que devo conferir?,"[Estado considerado: alerta moderado de vibracao rms no MT-042, 4,0 mm/s (ALT-DEMO-M)]
+Um alinhamento incorreto pode causar defeito nos rolamentos, vibrações e mesmo ruptura do eixo. No alinhamento/nivelamento deve-se considerar o efeito da temperatura sobre o motor e a máquina acionada, pois as diferentes dilatações das máquinas acopladas podem alterar o alinhamento durante o funcionamento.
+
+Fontes: [manual_weg_motores_inducao.txt — 3.1.2. ALINHAMENTO/NIVELAMENTO]
+Confiança: Alta",Alta,fallback_extrativo
+anomalia_mecanica,Já aconteceu algo parecido com esse motor antes?,Qual a tolerância de alinhamento que devo conferir? Já aconteceu algo parecido com esse motor antes?,"[Estado considerado: alerta moderado de vibracao rms no MT-042, 4,0 mm/s (ALT-DEMO-M)]
+Um alinhamento incorreto pode causar defeito nos rolamentos, vibrações e mesmo ruptura do eixo. No alinhamento/nivelamento deve-se considerar o efeito da temperatura sobre o motor e a máquina acionada, pois as diferentes dilatações das máquinas acopladas podem alterar o alinhamento durante o funcionamento.
+
+Fontes: [manual_weg_motores_inducao.txt — 3.1.2. ALINHAMENTO/NIVELAMENTO]
+Confiança: Média",Média,fallback_extrativo
+manutencao_preventiva,Qual o intervalo de relubrificação dos rolamentos do MT-042?,Qual o intervalo de relubrificação dos rolamentos do MT-042?,"[Estado considerado: MT-042 sem alerta ativo]
+Baseado no plano de manutenção geral do manual WEG (item 4.11), adaptado à criticidade ALTA do MT-042 (intervalos reduzidos em relação ao padrão do fabricante, dada a operação em regime contínuo na prensa hidráulica): Relubrificação dos rolamentos: a cada 4.500 horas de operação (ajustado para baixo em relação à tabela padrão do fabricante, por operar em ambiente com maior incidência de particulado da prensa hidráulica).
+
+Fontes: [ficha_manutencao_MT042.txt — 3. PLANO DE MANUTENÇÃO PREVENTIVA ESPECÍFICO DO MT-042]
+Confiança: Alta",Alta,fallback_extrativo
+manutencao_preventiva,Que graxa devo usar?,Qual o intervalo de relubrificação dos rolamentos do MT-042? Que graxa devo usar?,"[Estado considerado: MT-042 sem alerta ativo]
+Os motores WEG são fornecidos com graxa POLYREX EM (Esso), à base de Poliuréia. O período de relubrificação depende do tamanho do motor, velocidade de rotação, condições de serviço, tipo de graxa e temperatura de trabalho.
+
+Fontes: [manual_weg_motores_inducao.txt — 4.2.1.1. INTERVALOS DE LUBRIFICAÇÃO]
+Confiança: Alta",Alta,fallback_extrativo
+manutencao_preventiva,E com que frequência é feita a revisão completa?,Que graxa devo usar? E com que frequência é feita a revisão completa?,"[Estado considerado: MT-042 sem alerta ativo]
+Enrolamento do estator e rotor: inspeção visual e medição de resistência de isolação (anualmente, revisão parcial); limpeza e medição de resistência de isolação (revisão completa, cada 3 anos). Mancais: controle de ruído (diariamente); reengraxar respeitando intervalos da placa (semanalmente); limpeza e substituição se necessário (anualmente); inspeção de casquilho e pista de deslize (revisão completa).
+
+Fontes: [manual_weg_motores_inducao.txt — 4.11. PLANO DE MANUTENÇÃO (resumo)]
+Confiança: Alta",Alta,fallback_extrativo

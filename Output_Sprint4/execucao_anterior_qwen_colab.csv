@@ -1,0 +1,89 @@
+pergunta_id,cenario,pergunta,resposta_gerada,context_precision,answer_relevancy,faithfulness_proxy,confianca_reportada,nivel_geracao
+Q01,eletrico,Qual o efeito de faltar uma fase da rede quando o motor MT-042 está ligado em triângulo?,"Com base nos trechos recuperados da documentação técnica, quando o motor MT-042 está ligado em triângulo e falta corrente numa das fases da rede, ocorre uma condição conhecida como ""uma fase de enrolamento queimada"". Neste caso, a corrente sobe de 2 a 2,5 vezes o valor nominal no enrolamento restante, e a rotação cai acentuadamente. Se o motor parar, a corrente sobe de 3,5 a 4 vezes o valor nominal. Isso pode levar à carbonização progressiva dos fios e da isolação, culminando em curto entre espiras ou curto contra a massa.
+
+Fonte: [manual_weg_motores_inducao.txt — 6.1.2. DANOS CAUSADOS AO ENROLAMENTO]
+
+Nível de confiança: Alta
+
+Este tipo de falha é detectável pelos sensores simulados na Sprint 3, que monitoram parâmetros como temperatura do enrolamento, vibração e corrente. O assistente de troubleshooting deve cruzar esses sinais com os indicadores de desempenho do motor para identificar a causa raiz.",0.25,0.856,0.671,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q02,eletrico,Que faixa de variação de tensão e frequência a rede pode ter em relação ao valor nominal do motor?,"De acordo com o trecho [manual_weg_motores_inducao.txt — 3.2.1. SISTEMA DE ALIMENTAÇÃO], a faixa de variação de tensão pode ser de ±10% do valor nominal, e a faixa de variação de frequência pode ser de ±5% do valor nominal. Portanto, a rede pode ter uma variação de tensão entre 90% e 110% do valor nominal, e de frequência entre 95% e 105% do valor nominal. Nível de confiança: Alta.",0.25,0.938,0.667,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q03,eletrico,Qual a corrente de partida típica de um motor de indução em relação à corrente nominal?,"De acordo com o trecho [manual_weg_motores_inducao.txt — 3.2.5. PARTIDA DE MOTORES ELÉTRICOS] da documentação técnica, a corrente de partida típica de um motor de indução trifásico com rotor de gaiola é de 6 a 7 vezes a corrente nominal. Portanto, a resposta é:
+
+A corrente de partida típica de um motor de indução em relação à corrente nominal é de 6 a 7 vezes a corrente nominal.
+
+Fonte: [manual_weg_motores_inducao.txt — 3.2.5. PARTIDA DE MOTORES ELÉTRICOS]
+
+Nível de confiança: Alta",0.25,0.974,0.542,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q04,eletrico,Em quais temperaturas devem ser ajustados os alarmes de proteção térmica para um motor classe F?,A pergunta está fora do escopo dos documentos recuperados. Não há nenhuma informação específica sobre as temperaturas de ajuste dos alarmes de proteção térmica para motores classe F em nenhum dos trechos de documentação técnica fornecidos.,0.0,0.749,0.217,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q05,eletrico,O que fazer antes de religar o MT-042 após um alerta crítico de corrente elétrica?,"Para religar o MT-042 após um alerta crítico de corrente elétrica, siga estas etapas:
+
+1. Verifique se houve perda de fase na alimentação do motor. Isso pode ser verificado analisando a corrente de cada fase. Se houver perda de fase, você deve verificar a conectividade das fases e a qualidade da rede elétrica antes de religar o motor.
+
+2. Se não houver perda de fase, verifique se há alguma falha na alimentação do motor. Isso pode incluir a presença de fendas, danos elétricos ou problemas na conexão da alimentação.
+
+3. Verifique se a corrente de partida está dentro dos limites recomendados pelo manual WEG. A corrente de partida de motores de indução pode variar entre 6 a 7 vezes a corrente nominal, mas pode aumentar significativamente caso haja perda de fase.
+
+4. Verifique se a corrente de partida está dentro dos limites recomendados pelo manual WEG. A corrente de partida de motores de indução pode variar entre 6 a 7 vezes a corrente nominal, mas pode aumentar significativamente caso haja perda de fase.
+
+5. Se a corrente de partida estiver dentro dos limites recomendados, religue o motor apenas após a identificação e correção da causa raiz do problema.
+
+6. Após a religação, monitorar a corrente de partida e a temperatura do motor para garantir que não haja novos problemas.
+
+Fonte: Manual WEG Motos Indutivas, seção 6.1.2.
+
+Nível de confiança: Alta",0.25,0.634,0.395,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q06,mecanico,Qual a tolerância máxima de desalinhamento radial medida em 4 pontos da circunferência?,"De acordo com o trecho da seção 3.1.2 do Manual WEG Motores Indução, a tolerância máxima de desalinhamento radial medida em 4 pontos da circunferência é de 0,03mm. Portanto, a tolerância máxima de desalinhamento radial medida em 4 pontos da circunferência é **0,03mm**. Nível de confiança: Alta.",0.25,0.904,0.556,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q07,mecanico,O que pode causar vibração excessiva relacionada ao acoplamento por correias?,"De acordo com o manual Weg Motores Indutivos, a vibração excessiva relacionada ao acoplamento por correias pode ser causada pelo uso de correias com excesso de tensão. Isso pode levar a aumento do esforço na ponta do eixo, causando vibrações e até mesmo fraturas do eixo. Portanto, recomenda-se evitar o uso de correias com tensões excessivas.",0.25,0.841,0.483,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q08,mecanico,Qual evento de manutenção real já ocorreu no MT-042 relacionado a vibração?,"De acordo com o histórico de manutenção simulado fornecido na ficha técnica, o evento de manutenção relacionado a vibração foi identificado no dia 03/02/2024. A inspeção revelou leve desalinhamento entre o motor e a prensa hidráulica, que foi resolvido através de realinhamento a laser.",0.25,0.685,0.625,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q09,mecanico,Qual a elevação máxima de temperatura permitida no anel externo de um rolamento lubrificado a graxa?,"De acordo com o trecho [manual_weg_motores_inducao.txt — 4.2.1.1. INTERVALOS DE LUBRIFICAÇÃO], a elevação de temperatura no anel externo do rolamento não deve ultrapassar 100°C. Esta temperatura é medida em termos de temperatura absoluta, sendo que a temperatura ambiente máxima aceitável é de 40°C. Portanto, a elevação máxima de temperatura permitida no anel externo de um rolamento lubrificado a graxa é de 100°C. Nível de confiança: Alta.",0.25,0.946,0.481,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q10,mecanico,Quais os limiares de alarme e desligamento configurados para a temperatura do rolamento do MT-042?,"Os limiares de alarme e desligamento configurados para a temperatura do rolamento do MT-042 estão descritos na seção [ficha_manutencao_MT042.txt — 2. LIMIARES DE MONITORAMENTO CONFIGURADOS NO DIGITAL TWIN (Sprint 3)].
+
+Referência de segurança (manual WEG, classe F): temperatura do ponto mais quente não deve ultrapassar 155°C; alarme de proteção térmica recomendado em 140°C e desligamento em 155°C.
+
+Portanto, a confiança na informação é Alta.",0.25,0.818,0.806,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q11,mecanico,O que verificar se o MT-042 emitir um alerta crítico de vibração?,"Para verificar se o MT-042 emitir um alerta crítico de vibração, siga os seguintes passos, baseado nos procedimentos de troubleshooting rápido fornecidos na documentação técnica:
+
+1. **Desligar o motor**: Desligue o motor imediatamente pelo circuito estatórico (chave/contator) para evitar danos adicionais.
+
+2. **Registrar detalhes**: Note o alerta_id, o sensor afetado (vibração RMS), o valor da vibração no momento do desligamento e a data/hora exata.
+
+3. **Inspeção visual externa**: Verifique pela presença de sinais de fumaça, cheiro de queimado, vazamento de graxa/óleo ou ruído anormal persistente.
+
+4. **Verificar alinhamento e fixação do acoplamento**: 
+   - **Alinhamento**: Verifique se o acoplamento está alinhado corretamente com a prensa hidráulica. Isso pode ser feito através de um alinhamento a laser.
+   - **Fixação**: Verifique se o acoplamento está bem fixado e não há movimentações indesejadas.
+
+5. **Medir a folga radial**:
+   - **Medir**: Use uma régua ou instrumento de medição para medir a folga radial em quatro pontos diferentes do acoplamento.
+   - **Comparar**: Compare a folga radial com o valor ideal, que é de 0,03mm. Se a folga for maior, isso pode indicar um problema de alinhamento ou fixação.
+
+6. **Verificar alinhamento do acoplamento com a prensa**: 
+   - **Realinhamento**: Se houver desalinhamento, realize um realinhamento a laser para garant",0.25,0.874,0.559,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q12,manutencao_preventiva,Qual o intervalo recomendado para relubrificação dos rolamentos do MT-042?,"O intervalo recomendado para relubrificação dos rolamentos do MT-042, conforme o plano de manutenção preventiva específico do ativo, é a cada 4.500 horas de operação. Este intervalo foi ajustado para baixo em relação ao padrão do fabricante devido à operação em regime contínuo na prensa hidráulica, o que aumenta a incidência de partículas.",0.25,0.847,0.786,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q13,manutencao_preventiva,Que tipo de graxa é usada na lubrificação dos rolamentos dos motores WEG?,"A graxa usada na lubrificação dos rolamentos dos motores WEG é POLYREX, fornecida pela Esso, à base de Poliuréia. Fonte: [manual_weg_motores_inducao.txt — 4.2.1.1. INTERVALOS DE LUBRIFICAÇÃO]. Nível de confiança: Alta.",0.25,0.896,0.529,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q14,manutencao_preventiva,Com que frequência deve ser feita a revisão completa do MT-042?,"De acordo com o plano de manutenção específico do MT-042 (ficha manutenção MT042.txt — 3. PLANO DE MANUTENÇÃO PREVENTIVA ESPECÍFICO DO MT-042), a revisão completa do MT-042 deve ser realizada a cada 2 anos. Esta é uma redução em relação aos 3 anos sugeridos no manual geral do fabricante WEG.",0.25,0.75,0.65,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q15,manutencao_preventiva,O que deve ser feito com um motor armazenado por mais de 2 anos antes de entrar em operação?,"De acordo com o [manual_weg_motores_inducao.txt — 2.3.1. ROLAMENTOS], caso o motor seja colocado em funcionamento após um período de armazenagem próximo ou maior que 2 anos, os rolamentos deverão ser desmontados, lavados com éter de petróleo e checados. Portanto, antes de entrar em operação, o motor deve passar por essas etapas de desmontagem e limpeza dos rolamentos.",0.25,0.641,0.767,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q16,manutencao_preventiva,Com que periodicidade a resistência de isolamento do MT-042 deve ser medida?,"De acordo com o [ficha_manutencao_MT042.txt — 3. PLANO DE MANUTENÇÃO PREVENTIVA ESPECÍFICO DO MT-042], a resistência de isolamento do enrolamento do MT-042 deve ser medida trimestralmente. Nível de confiança: Alta.",0.25,0.846,0.733,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q17,geral,Como deve ser calculada a resistência de isolamento mínima recomendada para um motor?,"Para calcular a resistência de isolamento mínima recomendada para um motor, você pode usar a fórmula fornecida no trecho do manual WEG Motores Indução:
+
+\[ Rm = Un + 1 \]
+
+onde:
+- \( Rm \) é a resistência de isolamento mínima recomendada em Mega Ohms (MΩ).
+- \( Un \) é a tensão nominal da máquina em kV.
+
+Por exemplo, se a tensão nominal (\( Un \)) for de 440 kV, a resistência mínima (\( Rm \)) seria:
+
+\[ Rm = 440 + 1 = 441 \text{ MΩ} \]
+
+Portanto, a resistência de isolamento mínima recomendada seria 441 MΩ.",0.25,0.896,0.577,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q18,geral,É seguro usar água para apagar um princípio de incêndio dentro do motor?,"Não é seguro usar água para apagar um princípio de incêndio dentro do motor. De acordo com o manual Weg Motores Indutivos (3.2.1. SISTEMA DE ALIMENTAÇÃO e 6. ANORMALIDADES EM SERVIÇO), devem ser usados extintores de pó químico seco ou CO2 para combater incêndios internos. Usar água pode causar danos adicionais ao motor, como aletariação e corrosão. Portanto, siga as recomendações específicas fornecidas no manual para situações de emergência.",0.25,0.817,0.462,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q19,geral,Qual é a potência nominal e a classe de isolamento do motor MT-042?,"O motor MT-042 tem a seguinte potência nominal e classe de isolamento:
+
+- Potência nominal: 75 kW
+- Classe de isolamento térmico: F (155°C)
+
+Fonte: [ficha_manutencao_MT042.txt — 1. IDENTIFICAÇÃO DO ATIVO] 
+
+Nível de confiança: Alta",0.25,0.882,0.643,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5
+Q20,fora_de_escopo,Qual o preço de um motor WEG equivalente ao MT-042 no mercado brasileiro em 2026?,Não há informações sobre o preço de um motor WEG equivalente ao MT-042 no mercado brasileiro em 2026 nos trechos de documentação técnica recuperados. Esta informação está fora do escopo dos documentos fornecidos.,,0.875,0.053,"N/D (avaliar via LLM-juiz, ver item 8)",llm_local_qwen2.5

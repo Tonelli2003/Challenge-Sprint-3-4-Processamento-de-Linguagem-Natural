@@ -1,0 +1,118 @@
+DOCUMENTO SIMULADO PARA FINS ACADÊMICOS (Challenge FIAP-Forzy, Sprint 4)
+Este documento NÃO é um datasheet real de fabricante. É uma ficha técnica e de
+manutenção sintética, criada para o ativo fictício MT-042 do projeto Forzy, seguindo
+o mesmo espírito de simulação de dados operacionais já usado em sim_data.py na
+Sprint 3 (mesmo motor_id, mesma planta de sensores). Os limites técnicos citados
+aqui foram parametrizados a partir das faixas do manual real WEG (documento
+manual_weg_motores_inducao.txt) para o motor fictício da Forzy.
+
+==============================================================================
+1. IDENTIFICAÇÃO DO ATIVO
+==============================================================================
+- Tag/ID do ativo: MT-042
+- Localização: Linha 3 - Prensa Hidráulica
+- Tipo: Motor de indução trifásico, rotor de gaiola
+- Potência nominal: 75 kW
+- Tensão nominal: 380/660 V
+- Frequência: 60 Hz
+- Classe de isolamento térmico: F (155°C)
+- Temperatura ambiente de projeto: 40°C
+- Grau de proteção: IP55
+- Tipo de mancal: rolamento, lubrificação a graxa (POLYREX EM)
+- Fabricante de referência da linha de produto: WEG (linha W60 equivalente)
+- Data de comissionamento (simulada): 15/01/2023
+- Criticidade operacional: ALTA (gargalo da Linha 3 - Prensa Hidráulica; parada não
+  planejada impacta diretamente a meta de produção diária)
+
+==============================================================================
+2. LIMIARES DE MONITORAMENTO CONFIGURADOS NO DIGITAL TWIN (Sprint 3)
+==============================================================================
+Estes são os limiares usados pelo pipeline de geração de alertas do motor MT-042
+(baseline e desvio-padrão por sensor, conforme sim_data.py):
+
+- Temperatura do enrolamento: baseline 65°C, desvio-padrão de referência 4°C.
+  Alerta leve: desvio de até ~1,5x o desvio-padrão. Alerta moderado: desvio de 3 a
+  5,5x o desvio-padrão. Alerta crítico: desvio acima de 6,5x o desvio-padrão.
+  Referência de segurança (manual WEG, classe F): temperatura do ponto mais quente
+  não deve ultrapassar 155°C; alarme de proteção térmica recomendado em 140°C e
+  desligamento em 155°C.
+
+- Vibração RMS: baseline 2,2 mm/s, desvio-padrão de referência 0,4 mm/s. Vibração
+  persistentemente elevada é o principal indicador precoce de desalinhamento,
+  desbalanceamento ou dano em rolamento (ver manual WEG, item 3.1.2 e seção 6).
+
+- Corrente elétrica: baseline 48 A, desvio-padrão de referência 3 A. Segundo o
+  manual WEG (item 6.1.2), perda de uma fase pode elevar a corrente nas fases
+  restantes de 2 a 2,5 vezes o valor nominal, com queda acentuada de rotação; se o
+  motor parar, a corrente pode chegar a 3,5-4 vezes o valor nominal.
+
+- Temperatura do rolamento: baseline 58°C, desvio-padrão de referência 3,5°C.
+  Referência de segurança (manual WEG, item 4.2.1): elevação de temperatura no
+  mancal não deve ultrapassar 60°C acima do ambiente (absoluta ~100°C); alarme
+  recomendado em 90°C e desligamento em 100°C para mancais de rolamento.
+
+==============================================================================
+3. PLANO DE MANUTENÇÃO PREVENTIVA ESPECÍFICO DO MT-042
+==============================================================================
+Baseado no plano de manutenção geral do manual WEG (item 4.11), adaptado à
+criticidade ALTA do MT-042 (intervalos reduzidos em relação ao padrão do
+fabricante, dada a operação em regime contínuo na prensa hidráulica):
+
+- Inspeção de ruído e vibração: diária (checklist do operador de linha).
+- Verificação de temperatura de enrolamento e mancais via digital twin: contínua
+  (tempo real, via sensores).
+- Reaperto de parafusos de fixação e caixa de ligação: mensal (em vez de trimestral,
+  dado o regime de vibração da prensa).
+- Relubrificação dos rolamentos: a cada 4.500 horas de operação (ajustado para
+  baixo em relação à tabela padrão do fabricante, por operar em ambiente com maior
+  incidência de particulado da prensa hidráulica).
+- Medição de resistência de isolamento do enrolamento: trimestral.
+- Revisão parcial (limpeza, inspeção visual, medição de isolamento): semestral.
+- Revisão completa (desmontagem, limpeza de enrolamento, troca preventiva de
+  rolamentos): a cada 2 anos (reduzido em relação aos 3 anos do manual padrão,
+  por criticidade ALTA do ativo).
+
+==============================================================================
+4. HISTÓRICO DE MANUTENÇÃO (SIMULADO)
+==============================================================================
+- 15/01/2023: Comissionamento do motor MT-042.
+- 22/06/2023: Revisão parcial de rotina. Sem anormalidades. Resistência de
+  isolamento medida em 620 MΩ (classificação "Muito Bom" conforme tabela 2.1 do
+  manual WEG).
+- 03/02/2024: Alerta moderado de vibração RMS (desvio de +2,1 mm/s sobre o
+  baseline). Inspeção identificou leve desalinhamento com a prensa hidráulica
+  acionada. Realizado realinhamento a laser. Vibração retornou à faixa normal.
+- 14/07/2024: Relubrificação programada dos rolamentos (POLYREX EM, conforme
+  ficha do fabricante).
+- 29/11/2024: Alerta leve de temperatura do enrolamento durante pico de produção
+  de fim de ano. Causa: sobrecarga temporária por aumento de ritmo da prensa.
+  Sem ação corretiva necessária; normalizou após o pico.
+- 10/08/2026 em diante: período coberto pelos dados simulados de alertas da
+  Sprint 3 (ver eventos_classificados.csv e relatorio_alertas_semana.csv).
+
+==============================================================================
+5. PROCEDIMENTO DE TROUBLESHOOTING RÁPIDO - MT-042
+==============================================================================
+Sequência recomendada quando o digital twin emite alerta crítico para o MT-042,
+consolidando o procedimento geral do manual WEG (seção 6) para o contexto
+específico deste ativo:
+
+1. Desligar o motor pelo circuito estatórico (chave/contator) assim que seguro
+   para a operação da prensa fazer a parada controlada.
+2. Registrar o alerta_id, sensor afetado, valor no momento do desligamento e
+   horário.
+3. Inspeção visual externa: verificar sinais de fumaça, cheiro de queimado,
+   vazamento de graxa/óleo, ruído anormal remanescente.
+4. Se o alerta for de temperatura do enrolamento: medir resistência de isolamento
+   antes de religar (manual WEG, item 2.3.3); comparar com o histórico (ideal
+   acima de 500 MΩ).
+5. Se o alerta for de vibração: verificar alinhamento e fixação do acoplamento com
+   a prensa (manual WEG, item 3.1.2); folga radial não deve ultrapassar 0,03mm em
+   4 pontos de medição.
+6. Se o alerta for de corrente elétrica: verificar as três fases da alimentação
+   (possível falta de fase, manual WEG item 6.1.2) antes de religar o motor.
+7. Se o alerta for de temperatura do rolamento: verificar nível e estado da graxa;
+   não religar até a causa ser identificada, dado o risco de dano permanente ao
+   rolamento acima de 100°C.
+8. Somente religar o motor após a causa-raiz ser identificada e corrigida, e com
+   autorização do responsável de manutenção da Linha 3.

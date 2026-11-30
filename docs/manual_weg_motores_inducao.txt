@@ -1,0 +1,338 @@
+FONTE: WEG Indústrias S.A. - Máquinas. "Manual de Instalação e Manutenção - Motores
+Elétricos de Indução Trifásicos de Alta e Baixa Tensão". Documento 9300.0008 P/3,
+Fevereiro de 2003. Documento técnico público do fabricante, obtido em:
+http://ftp.demec.ufpr.br/disciplinas/TM249/Material%20de%20aula/MOTORES%20-%20WEG.pdf
+Usado neste projeto acadêmico exclusivamente como base de conhecimento técnico para
+o pipeline RAG (chunking, indexação, recuperação) da Sprint 4 do Challenge FIAP-Forzy.
+
+==============================================================================
+1. INTRODUÇÃO
+==============================================================================
+IMPORTANTE: Este manual visa atender todos os motores trifásicos de indução com
+rotor de gaiola e anéis da WEG Máquinas. Para os motores com grandes especialidades
+construtivas, caso seja necessário algum esclarecimento adicional, solicitamos
+contatar a WEG Máquinas. Todos os procedimentos e normas constantes neste manual
+deverão ser seguidos para garantir o bom funcionamento do equipamento e segurança
+do pessoal envolvido na operação do mesmo.
+
+==============================================================================
+2. INSTRUÇÕES GERAIS
+==============================================================================
+
+2.1. INSTRUÇÕES DE SEGURANÇA
+Todos que trabalham em instalações elétricas, seja na montagem, na operação ou na
+manutenção, deverão ser permanentemente informados e atualizados sobre as normas e
+prescrições de segurança que regem o serviço. Motores deste tipo quando
+impropriamente utilizados, incorretamente utilizados ou se receberem manutenção
+deficiente ou ainda se receberem intervenção de pessoas não qualificadas, podem vir
+a causar sérios danos pessoais e/ou materiais. Recomenda-se que estes serviços sejam
+efetuados por pessoal qualificado.
+
+2.2. RECEBIMENTO
+Os motores fornecidos são testados e estão em perfeitas condições de operação. A
+caixa ou container deverá ser checada logo após sua recepção, a fim de verificar a
+existência de eventuais danos provocados pelo transporte. Qualquer não conformidade
+deverá ser comunicada imediatamente à empresa transportadora, à seguradora e à WEG
+Máquinas.
+
+2.3. ARMAZENAGEM
+Caso o motor não seja desempacotado imediatamente, a caixa deverá ser colocada em
+lugar protegido de umidade, vapores, rápidas trocas de calor, roedores e insetos.
+Os motores devem ser armazenados em locais isentos de vibrações para que os mancais
+não se danifiquem.
+
+2.3.1. ROLAMENTOS
+Caso o motor seja colocado em funcionamento em um período de armazenagem menor ou
+igual a 6 meses, não se faz necessário o controle. Rotacione o rotor mensalmente
+(manualmente) para uma outra posição. Após 6 meses de armazenagem, antes da entrada
+em operação, os rolamentos devem ser relubrificados. Caso o motor seja colocado em
+funcionamento após um período de armazenagem próximo ou maior que 2 anos, os
+rolamentos deverão ser desmontados, lavados com éter de petróleo e checados.
+
+2.3.3. RESISTÊNCIA DE ISOLAMENTO
+A resistência de isolamento do enrolamento deve ser medida antes da entrada em
+serviço. A resistência Rm do isolamento mínima recomendada em Mega Ohm, com o
+enrolamento a 40ºC, é dada pela fórmula Rm = Un + 1, onde Un é a tensão nominal da
+máquina em kV.
+
+Tabela 2.1. - Limites orientativos da resistência de isolamento em máquinas elétricas:
+- 2MΩ ou menor: Ruim
+- < 50MΩ: Perigoso
+- 50...100MΩ: Regular
+- 100...500MΩ: Bom
+- 500...1000MΩ: Muito Bom
+- > 1000MΩ: Ótimo
+
+Tabela 2.2. - Índice de polarização (relação entre 1 e 10 minutos):
+- 1 ou menor: Ruim
+- < 1,5: Perigoso
+- 1,5 a 2,0: Regular
+- 2,0 a 3,0: Bom
+- 3,0 a 4,0: Muito Bom
+- > 4,0: Ótimo
+
+Se a resistência do isolamento for menor que os valores obtidos pela fórmula acima,
+os motores terão que ser submetidos a um processo de secagem (ver item 4.8).
+
+==============================================================================
+3. INSTALAÇÃO
+==============================================================================
+
+Máquinas elétricas devem ser instaladas em locais que permitam fácil acesso para
+inspeção e manutenção, principalmente no que se refere aos mancais (relubrificação)
+e inspeção das escovas. Em nenhuma circunstância os motores poderão ser cobertos por
+caixas ou outras coberturas que possam impedir ou diminuir a livre circulação do ar
+de ventilação. O ambiente no local de instalação deverá ter condições de renovação
+de ar da ordem de 20m³ por minuto para cada 100kW de potência da máquina.
+
+3.1. ASPECTOS MECÂNICOS
+
+3.1.1. FUNDAÇÕES
+A fundação onde está colocado o motor deve ser plana e, se possível, isenta de
+vibrações. Recomenda-se uma fundação de concreto. Se o dimensionamento não for
+criteriosamente executado poderá ocasionar sérios problemas de vibração do conjunto
+fundação, motor e máquina acionada.
+
+3.1.2. ALINHAMENTO/NIVELAMENTO
+A máquina elétrica deve estar perfeitamente alinhada com a máquina acionada,
+especialmente nos casos de acoplamento direto. Um alinhamento incorreto pode causar
+defeito nos rolamentos, vibrações e mesmo ruptura do eixo. Uma medição em 4
+diferentes pontos de circunferência não poderá apresentar uma diferença maior que
+0,03mm. No alinhamento/nivelamento deve-se considerar o efeito da temperatura sobre
+o motor e a máquina acionada, pois as diferentes dilatações das máquinas acopladas
+podem alterar o alinhamento durante o funcionamento.
+
+3.1.3. ACOPLAMENTOS
+a) Acoplamento direto: deve-se preferir sempre o acoplamento direto, devido ao
+menor custo, reduzido espaço ocupado, ausência de deslizamento e maior segurança.
+Valores das folgas recomendadas para acoplamento direto (2 polos / 3+ polos):
+Radial 0,03mm / 0,05mm; Axial 3 a 4mm / 3 a 4mm; Angular 0,10mm / 0,10mm.
+b) Acoplamento por engrenagens: mal alinhadas, dão origem a solavancos que provocam
+vibrações na própria transmissão e no motor.
+c) Acoplamento por polias e correias: correia com excesso de tensão aumenta o
+esforço na ponta de eixo, causando vibração e fadiga, podendo chegar até a fratura
+do eixo. Deve ser evitado o uso de polias demasiadamente pequenas.
+
+3.2. ASPECTOS ELÉTRICOS
+
+3.2.1. SISTEMA DE ALIMENTAÇÃO
+Os condutores e todo o sistema de proteção devem garantir uma qualidade de energia
+elétrica nos bornes do motor dentro dos seguintes parâmetros: Tensão pode variar
+dentro de uma faixa de ±10% do valor nominal; Frequência pode variar dentro de uma
+faixa de ±5% do valor nominal; combinada Tensão/Frequência pode existir uma
+variação de ±10%.
+
+3.2.5. PARTIDA DE MOTORES ELÉTRICOS
+A) Partida direta: sempre que possível, a partida de um motor trifásico com rotor
+de gaiola deve ser direta (a plena tensão), por meio de um contator. A corrente de
+partida de motores de indução atinge valores da ordem de 6 a 7 vezes a corrente
+nominal.
+B) Partida com chave compensadora: usa sistema de partida indireta com tensão
+reduzida para reduzir a corrente de partida, através de um autotransformador.
+C) Partida estrela-triângulo: é fundamental que o motor tenha possibilidade de
+ligação de dupla tensão, e que a maior tensão seja igual à menor multiplicada por
+√3 (ex: 380/660V).
+D) Part-winding, E) Partida série-paralelo, F) Partida com reostato para motores
+de rotor de anéis.
+
+3.2.6. PROTEÇÃO DOS MOTORES
+Nos circuitos de motores há, em princípio, dois tipos de proteção: a proteção dos
+motores contra sobrecarga/rotor bloqueado e a proteção dos circuitos contra curto
+circuito. Os motores em regime contínuo devem ser protegidos contra sobrecargas,
+geralmente com relé térmico com corrente de ajuste igual ou inferior à corrente
+nominal multiplicada por 1,25 (fator de serviço ≥1,15) ou 1,15 (fator de serviço
+1,0), conforme NBR-5410.
+
+3.2.6.1. LIMITES DE TEMPERATURA PARA OS ENROLAMENTOS
+A temperatura do ponto mais quente do enrolamento deve ser mantida abaixo do limite
+da classe térmica. A temperatura ambiente é, no máximo, 40°C por norma.
+
+Tabela - Temperatura do ponto mais quente por classe de isolamento (ambiente 40°C):
+- Classe B: elevação de temperatura 80°C, diferença ponto mais quente 10°C, total 130°C
+- Classe F: elevação de temperatura 100°C, diferença ponto mais quente 15°C, total 155°C
+- Classe H: elevação de temperatura 125°C, diferença ponto mais quente 15°C, total 180°C
+
+Ajuste recomendado de relés de proteção térmica:
+- Classe F: Alarme 140ºC / Desligamento 155ºC.
+- Classe H: Alarme 155ºC / Desligamento 180ºC.
+Os valores de alarme e desligamento não devem ultrapassar os indicados.
+
+Tabela 3.2 - Comparação entre sistemas de proteção de motores (causas de
+sobreaquecimento vs. nível de proteção obtido):
+1. Sobrecarga com corrente 1,2x nominal: não protegido (só fusível) / protegido
+   (fusível+protetor térmico) / protegido (sondas térmicas no motor).
+2. Regimes de carga S1 a S8: não protegido / semi-protegido / protegido.
+3. Frenagens, reversões, partidas frequentes: não protegido / semi-protegido / protegido.
+4. Mais de 15 partidas por hora: não protegido / semi-protegido / protegido.
+5. Rotor bloqueado: semi-protegido / semi-protegido / protegido.
+6. Falta de fase: não protegido / semi-protegido / protegido.
+7. Variação de tensão excessiva: não protegido / protegido / protegido.
+8. Variação de frequência na rede: não protegido / protegido / protegido.
+9. Temperatura ambiente excessiva: não protegido / protegido / protegido.
+10. Aquecimento externo (rolamentos, correias, polias): não protegido / não protegido / protegido.
+11. Obstrução na ventilação: não protegido / não protegido / protegido.
+
+3.3. ENTRADA EM SERVIÇO
+
+3.3.1. EXAME PRELIMINAR
+Antes da partida inicial ou após longo tempo sem operação, verificar: motor limpo e
+sem materiais de embalagem; tensão e frequência compatíveis com a rede; conexões do
+acoplamento apertadas e engraxadas; motor alinhado; rolamentos lubrificados; bornes
+conectados; cabos de proteção térmica e aterramento conectados; resistência de
+isolamento dentro do valor prescrito; área de trabalho livre de ferramentas; parafusos
+apertados; motor gira sem ruídos estranhos em vazio; ventilação OK.
+
+3.3.3. FUNCIONAMENTO
+Acionar o motor acoplado à carga até atingir sua estabilidade térmica e observar se
+aparecem ruídos e vibrações anormais ou aquecimentos excessivos. Caso houverem
+variações de vibração significativas entre a condição inicial e a condição após
+estabilidade térmica, é necessário reanalisar o alinhamento e nivelamento. Em regime
+contínuo, sem oscilação de carga, a corrente não deve exceder a corrente nominal
+vezes o fator de serviço indicado na placa.
+
+3.4. PROPRIEDADES ACÚSTICAS
+As seguintes partes de um motor podem produzir ruído na faixa audível: sistema de
+refrigeração, escovas, rolamentos, circuito magnético. Se o ruído se origina nos
+rolamentos ou no circuito magnético, ele se deve a vibrações mecânicas que podem
+propagar-se através da fundação, paredes ou tubulações.
+
+==============================================================================
+4. MANUTENÇÃO
+==============================================================================
+
+Em uma manutenção de motores elétricos, deve-se inspecionar periodicamente:
+níveis de isolamento, elevação de temperatura (enrolamentos e mancais), desgastes,
+lubrificação dos rolamentos, vida útil dos mancais, fluxo de ar do ventilador,
+níveis de vibração, desgastes de escovas e anéis coletores. A não observância pode
+significar paradas não desejadas do equipamento.
+
+4.1. LIMPEZA
+Os motores devem ser mantidos limpos, isentos de poeira, detritos e óleos.
+
+4.1.1. REVISÃO PARCIAL: drenar água condensada; limpar interior da caixa de
+ligação; inspeção visual do isolamento; limpar anéis coletores; verificar condições
+das escovas; limpeza do trocador de calor.
+
+4.1.2. REVISÃO COMPLETA: limpar enrolamentos; passar ar comprimido pelos canais de
+ventilação; drenar água condensada; medir resistência de isolamento; limpar
+escovas/porta-escovas; limpar trocador de calor completamente.
+
+4.2. LUBRIFICAÇÃO
+
+4.2.1. MANCAIS LUBRIFICADOS A GRAXA
+O ruído nos motores deverá ser observado em intervalos regulares de 1 a 4 meses.
+O controle da temperatura num mancal faz parte da manutenção de rotina: a elevação
+de temperatura não deverá ultrapassar os 60ºC medido no anel externo do rolamento
+(temperatura absoluta = 60°C + ambiente máx. 40°C = 100°C). As temperaturas de
+alarme e desligamento para mancais de rolamento podem ser ajustadas respectivamente
+para 90ºC e 100ºC.
+
+4.2.1.1. INTERVALOS DE LUBRIFICAÇÃO
+Os motores WEG são fornecidos com graxa POLYREX EM (Esso), à base de Poliuréia. O
+período de relubrificação depende do tamanho do motor, velocidade de rotação,
+condições de serviço, tipo de graxa e temperatura de trabalho. O motor que
+permanecer em estoque deve ser relubrificado a cada 6 meses, girando o eixo
+mensalmente para homogeneizar a graxa.
+
+4.2.1.4. INSTRUÇÕES PARA LUBRIFICAÇÃO
+Etapas de relubrificação dos rolamentos: (1) retirar a tampa do dreno; (2) limpar
+com pano de algodão as proximidades do orifício da graxeira; (3) com o rotor em
+funcionamento, adicionar graxa com pistola engraxadeira manual até sair pelo dreno
+ou até a quantidade tabelada; (4) deixar o motor funcionando até escoar o excesso
+de graxa. Nunca misturar graxas de bases diferentes (ex.: lítio com sódio ou cálcio).
+
+4.2.2.4. AJUSTE DAS PROTEÇÕES (PT100) - mancais de deslizamento
+Temperaturas a ajustar no sistema de proteção do mancal de deslizamento: Alarme
+100ºC / Desligamento 120ºC.
+
+4.2.2.6. LUBRIFICAÇÃO (mancal de deslizamento)
+A troca do óleo dos mancais deve ser efetuada a cada 8000 horas de trabalho, ou
+sempre que o lubrificante apresentar alterações em suas características.
+
+4.3. CONTROLE DO ENTREFERRO (motores abertos de grande potência)
+Após desmontagens e montagens do motor, a variação do entreferro em dois pontos
+diametralmente opostos terá que ser inferior a 10% da medida do entreferro médio.
+
+4.6. ESCOVAS (para motores com rotor bobinado)
+As escovas deverão ser semanalmente observadas durante o serviço. Nunca devem ser
+misturados sobre o mesmo anel escovas de tipos diferentes. Molas cansadas devem ser
+substituídas.
+
+4.8. SECAGEM DOS ENROLAMENTOS
+A taxa de incremento da temperatura não deve exceder 5ºC por hora, e a temperatura
+final não deve exceder 150ºC. O processo deve continuar até que sucessivas medições
+de resistência de isolamento indiquem que esta atingiu o valor mínimo especificado.
+
+4.11. PLANO DE MANUTENÇÃO (resumo)
+- Motor completo: inspeção de ruído e vibração (diariamente); drenar água
+  condensada (semanalmente); reapertar parafusos (cada 3 meses); desmontar motor e
+  checar peças (revisão completa, cada 3 anos).
+- Enrolamento do estator e rotor: inspeção visual e medição de resistência de
+  isolação (anualmente, revisão parcial); limpeza e medição de resistência de
+  isolação (revisão completa, cada 3 anos).
+- Mancais: controle de ruído (diariamente); reengraxar respeitando intervalos da
+  placa (semanalmente); limpeza e substituição se necessário (anualmente); inspeção
+  de casquilho e pista de deslize (revisão completa).
+- Caixas de ligação e aterramentos: limpar interior e reapertar parafusos
+  (anualmente e na revisão completa).
+- Acoplamento: checar alinhamento e fixação (após 1ª semana, anualmente e na
+  revisão completa).
+- Escovas: controle e substituição quando o comprimento estiver gasto (semanalmente).
+
+==============================================================================
+6. ANORMALIDADES EM SERVIÇO
+==============================================================================
+
+Grande parte das anormalidades que prejudicam a operação normal das máquinas
+elétricas podem ser evitadas com providências e cuidados de caráter preventivo.
+Ventilação suficiente, limpeza e manutenção cuidadosa são fatores de maior
+importância. É importante intervir imediatamente ao surgirem fenômenos como:
+vibrações, batidas de eixo, resistência de isolação permanentemente decrescente,
+indícios de fumaça e fogo, centelhamento ou forte desgaste nos anéis coletores e
+escovas, variações bruscas de temperatura nos mancais ou nos rolamentos.
+
+A primeira providência a ser tomada quando ocorrem anormalidades de natureza
+elétrica ou mecânica é desligar os motores e examinar todas as partes mecânicas e
+elétricas da instalação. Em caso de incêndio, a instalação deverá ser isolada da
+rede. Para combater fogo no interior do motor, devem ser usados extintores de pó
+químico seco ou CO2, mas nunca água.
+
+6.1. DANOS COMUNS A MOTORES DE INDUÇÃO
+Os motores WEG Máquinas são normalmente projetados para classe de isolamento F
+(155ºC), e para temperatura ambiente de 40ºC. A maioria dos defeitos nos
+enrolamentos se origina quando são ultrapassadas as temperaturas limites, em
+consequência de sobrecarga de corrente. Eles se revelam por escurecimento ou
+carbonização da isolação dos fios.
+
+6.1.1. CURTO ENTRE ESPIRAS
+O curto-circuito entre espiras pode ser consequência de coincidirem casualmente
+dois pontos defeituosos na isolação dos fios, ou de defeitos provocados
+simultaneamente em dois fios que correm lado a lado. Nas três fases se manifestam
+correntes desiguais cuja diferença, conforme as circunstâncias, pode ser tão
+pequena que a proteção do motor nem reaja. Curtos entre espiras, contra o ferro ou
+entre fases, ocorrem raramente e quase sempre nos primeiros tempos após a
+colocação em serviço.
+
+6.1.2. DANOS CAUSADOS AO ENROLAMENTO
+a) UMA FASE DE ENROLAMENTO QUEIMADA: ocorre quando o motor trabalha ligado em
+triângulo e falta corrente num condutor da rede. A corrente sobe de 2 a 2,5 vezes
+no enrolamento restante, e a rotação cai acentuadamente; se o motor parar, a
+corrente sobe de 3,5 a 4 vezes o valor nominal. Na maioria das vezes, o defeito se
+deve à ausência de chave de proteção ou a uma regulagem excessivamente alta dessa
+chave.
+b) DUAS FASES DO ENROLAMENTO QUEIMADAS: ocorre se falta corrente num condutor da
+rede e o enrolamento do motor está ligado em estrela. Uma fase fica sem corrente
+enquanto as outras passam a absorver toda a potência e conduzir corrente
+demasiadamente elevada; o escorregamento chega quase a duplicar.
+c) TRÊS FASES DO ENROLAMENTO QUEIMADAS: causa provável quando o motor é protegido
+apenas por fusíveis - a sobrecarga no motor é a causa da anormalidade, levando à
+carbonização progressiva dos fios e da isolação, culminando em curto entre espiras
+ou curto contra a massa.
+
+NOTA GERAL DE INTERPRETAÇÃO (não é parte literal do manual, mas orientação de uso
+neste projeto): os sintomas descritos nesta seção 6 (temperatura elevada, vibração,
+ruído anômalo, variação de corrente, faiscamento) são os mesmos parâmetros
+monitorados pelos sensores simulados na Sprint 3 (temperatura do enrolamento,
+vibração, corrente). O assistente de troubleshooting deve cruzar o estado
+operacional atual (Sprint 3) com os limiares e causas descritos aqui (Sprint 4)
+para fundamentar suas respostas.

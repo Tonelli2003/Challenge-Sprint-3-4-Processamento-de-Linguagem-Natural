@@ -1,0 +1,16 @@
+alerta_id,clareza,precisao,utilidade,media,observacao,nivel,precisao_motor,precisao_sensor,precisao_direcao,precisao_magnitude,precisao_valor_atual,precisao_janela,precisao_timestamp,clareza_frases_curtas,clareza_sem_jargao_interno,utilidade_recomendacao,utilidade_horizonte_coerente
+TESTE-01,5,5,5,5.0,"Reproduz o exemplo do enunciado e acrescenta local, horário e valor atual.",moderado,True,True,True,True,True,True,True,True,True,True,True
+TESTE-02,4,5,4,4.33,"Correto; para um alerta leve de 2,1 A, o texto é um pouco longo.",leve,True,True,True,True,True,True,True,True,True,True,True
+TESTE-03,5,5,5,5.0,"Urgência clara, cita múltiplo de σ e ação imediata.",critico,True,True,True,True,True,True,True,True,True,True,True
+TESTE-04,5,5,4,4.67,"Claro; 'próxima manutenção' é adequado a leve, mas sem data concreta.",leve,True,True,True,True,True,True,True,True,True,True,True
+TESTE-05,5,5,5,5.0,"Recomendação elétrica completa (fases, carga, conexões).",moderado,True,True,True,True,True,True,True,True,True,True,True
+TESTE-06,5,5,5,5.0,Crítico de vibração com ação concreta no acoplamento.,critico,True,True,True,True,True,True,True,True,True,True,True
+TESTE-07,5,5,4,4.67,Janela de 24 h bem verbalizada; ação de rotina coerente.,leve,True,True,True,True,True,True,True,True,True,True,True
+TESTE-08,5,5,5,5.0,Desvio alto em janela curta bem comunicado.,critico,True,True,True,True,True,True,True,True,True,True,True
+TESTE-09,5,5,4,4.67,Tom de atenção adequado; 'neste turno' dá horizonte claro.,moderado,True,True,True,True,True,True,True,True,True,True,True
+TESTE-10,5,5,5,5.0,Queda tratada corretamente ('abaixo') com recomendação de calibração.,leve,True,True,True,True,True,True,True,True,True,True,True
+TESTE-11,5,5,5,5.0,Crítico elétrico coerente com o procedimento da ficha do MT-042.,critico,True,True,True,True,True,True,True,True,True,True,True
+TESTE-12,5,5,4,4.67,Simples e direto; ação de acompanhamento é suficiente.,leve,True,True,True,True,True,True,True,True,True,True,True
+TESTE-13,5,5,4,4.67,"Direto, sem informação supérflua.",moderado,True,True,True,True,True,True,True,True,True,True,True
+TESTE-14,5,5,5,5.0,Valor atual e risco explícitos.,critico,True,True,True,True,True,True,True,True,True,True,True
+TESTE-15,5,5,4,4.67,"Claro, recomendação adequada ao moderado.",moderado,True,True,True,True,True,True,True,True,True,True,True

@@ -1,0 +1,120 @@
+{
+  "niveis": {
+    "embeddings": "spaCy pt_core_news_lg (300 d)",
+    "rerank": "heurístico (cabeçalho + estado + ativo)",
+    "geracao": {
+      "fallback_extrativo": 19,
+      "recusa_fora_de_escopo": 1
+    }
+  },
+  "corpus": {
+    "chunks": 44,
+    "secoes": 39
+  },
+  "retrieval_final": {
+    "context_precision": 0.908,
+    "hit@1": 0.842,
+    "hit@4": 1.0,
+    "mrr": 0.912,
+    "recall_secoes": 0.895
+  },
+  "retrieval_ablacao": [
+    {
+      "configuracao": "só denso (FAISS)",
+      "context_precision": 0.404,
+      "hit@1": 0.263,
+      "hit@4": 0.632,
+      "mrr": 0.404,
+      "recall_secoes": 0.553
+    },
+    {
+      "configuracao": "só BM25",
+      "context_precision": 0.86,
+      "hit@1": 0.789,
+      "hit@4": 0.947,
+      "mrr": 0.86,
+      "recall_secoes": 0.868
+    },
+    {
+      "configuracao": "híbrido",
+      "context_precision": 0.904,
+      "hit@1": 0.842,
+      "hit@4": 1.0,
+      "mrr": 0.912,
+      "recall_secoes": 0.895
+    },
+    {
+      "configuracao": "híbrido + re-ranking (final)",
+      "context_precision": 0.908,
+      "hit@1": 0.842,
+      "hit@4": 1.0,
+      "mrr": 0.912,
+      "recall_secoes": 0.895
+    },
+    {
+      "configuracao": "híbrido + re-ranking + expansão (glossário)",
+      "context_precision": 0.93,
+      "hit@1": 0.895,
+      "hit@4": 1.0,
+      "mrr": 0.939,
+      "recall_secoes": 0.868
+    }
+  ],
+  "assistente_medias": {
+    "context_precision": 0.908,
+    "faithfulness_proxy": 1.0,
+    "faithfulness_llm_juiz": null,
+    "answer_relevancy": 0.776,
+    "fatos_chave_recall": 0.705,
+    "rougeL_vs_referencia": 0.341
+  },
+  "decisao_escopo_correta": "20/20",
+  "comparacao_llm_anterior": {
+    "execucao_anterior_qwen2.5 (Colab)": {
+      "fatos_chave_recall": 0.748,
+      "rougeL_vs_referencia": 0.31
+    },
+    "esta_execucao (fallback_extrativo)": {
+      "fatos_chave_recall": 0.705,
+      "rougeL_vs_referencia": 0.341
+    }
+  },
+  "testes_limites": [
+    {
+      "tipo": "fora_de_escopo",
+      "recusou": true,
+      "confianca": "Baixa",
+      "numeros_sem_suporte": []
+    },
+    {
+      "tipo": "fora_de_escopo",
+      "recusou": true,
+      "confianca": "Baixa",
+      "numeros_sem_suporte": []
+    },
+    {
+      "tipo": "fora_do_dominio",
+      "recusou": true,
+      "confianca": "Baixa",
+      "numeros_sem_suporte": []
+    },
+    {
+      "tipo": "parcialmente_coberta",
+      "recusou": false,
+      "confianca": "Alta",
+      "numeros_sem_suporte": []
+    },
+    {
+      "tipo": "premissa_falsa",
+      "recusou": false,
+      "confianca": "Alta",
+      "numeros_sem_suporte": []
+    },
+    {
+      "tipo": "ambigua",
+      "recusou": false,
+      "confianca": "Baixa",
+      "numeros_sem_suporte": []
+    }
+  ]
+}

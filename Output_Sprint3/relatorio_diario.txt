@@ -1,0 +1,32 @@
+RELATÓRIO OPERACIONAL DIÁRIO
+Período: 16 de agosto às 00:00 a 16 de agosto às 23:59
+
+1. ALERTAS EMITIDOS
+- Foram emitidos 6 alertas: 3 críticos, 1 moderado e 2 leves. [fonte: ALT-1013, ALT-1015, ALT-1005, ALT-1014, ALT-1010, ALT-1026]
+- Motor MT-023: 2 alertas, dos quais 1 crítico. [fonte: ALT-1005, ALT-1014]
+- Motor MT-042: 1 alerta, dos quais 1 crítico. [fonte: ALT-1013]
+- Motor MT-089: 3 alertas, dos quais 1 crítico. [fonte: ALT-1015, ALT-1010, ALT-1026]
+
+2. EQUIPAMENTOS EM RISCO
+- Motor MT-089 (Linha 5 - Compressor de Ar): 1 alerta crítico e 1 moderado; maior desvio na temperatura do rolamento (+29,3°C, valor 87,3°C). [fonte: ALT-1026, temperatura_rolamento, 16/08 22:30; demais: ALT-1015, ALT-1010]
+- Motor MT-023 (Linha 2 - Bomba de Refrigeração): 1 alerta crítico e 0 moderados; maior desvio na temperatura do rolamento (+29°C, valor 87°C). [fonte: ALT-1014, temperatura_rolamento, 16/08 20:45; demais: ALT-1005]
+- Motor MT-042 (Linha 3 - Prensa Hidráulica): 1 alerta crítico e 0 moderados; maior desvio na vibração (RMS) (+3,9 mm/s, valor 6,1 mm/s). [fonte: ALT-1013, vibracao_rms, 16/08 01:30; demais: —]
+
+3. TENDÊNCIAS OBSERVADAS
+- Temperatura do enrolamento: 1 alerta, tendência não estimável (poucos alertas no período). [fonte: ALT-1005]
+- Temperatura do rolamento: 2 alertas, tendência não estimável (poucos alertas no período). [fonte: ALT-1014, ALT-1026]
+- Vibração (RMS): 3 alertas, tendência em queda (média de 5,7σ na 1ª metade → 4σ na 2ª). [fonte: ALT-1013, ALT-1015, ALT-1010]
+- Registros de turno classificados automaticamente: 8 (3 de manutenção corretiva, 2 de manutenção preventiva, 2 de anomalia elétrica, 1 de operação normal). [fonte: EVT-2050, EVT-2043, EVT-2057, EVT-2003, EVT-2035, EVT-2023 e mais 2]
+- Motor MT-042: 1 relato de anomalia no livro de turno. [fonte: EVT-2057]
+- Motor MT-056: 1 relato de anomalia no livro de turno. [fonte: EVT-2035]
+
+4. RECOMENDAÇÕES PRELIMINARES
+- Motor MT-089: realizar verificação da lubrificação e do estado dos rolamentos imediatamente. [fonte: ALT-1026, temperatura_rolamento, 16/08 22:30]
+- Motor MT-023: realizar verificação da lubrificação e do estado dos rolamentos imediatamente. [fonte: ALT-1014, temperatura_rolamento, 16/08 20:45]
+- Motor MT-042: realizar inspeção de alinhamento e da fixação mecânica do acoplamento imediatamente. [fonte: ALT-1013, vibracao_rms, 16/08 01:30]
+
+5. NARRATIVA DOS ALERTAS CRÍTICOS E MODERADOS
+- ATENÇÃO — condição crítica no Motor MT-042 (Linha 3 - Prensa Hidráulica) em 16 de agosto às 01:30. A vibração (RMS) está +3,9 mm/s acima do baseline (2,2 mm/s) nas últimas 2 horas (≈9,8σ) e está em 6,1 mm/s. Risco iminente de falha do equipamento: acione imediatamente a manutenção para inspeção de alinhamento e da fixação mecânica do acoplamento e avalie a parada controlada. [fonte: ALT-1013]
+- ATENÇÃO — condição crítica no Motor MT-089 (Linha 5 - Compressor de Ar) em 16 de agosto às 22:30. A temperatura do rolamento está +29,3°C acima do baseline (58°C) nas últimas 6 horas (≈8,4σ) e está em 87,3°C. Risco iminente de falha do equipamento: acione imediatamente a manutenção para verificação da lubrificação e do estado dos rolamentos e avalie a parada controlada. [fonte: ALT-1026]
+- ATENÇÃO — alerta crítico no Motor MT-023 (Linha 2 - Bomba de Refrigeração), registrado em 16 de agosto às 20:45. A temperatura do rolamento apresentou desvio severo de +29°C acima do baseline (58°C) nas últimas 2 horas, cerca de 8,3× o desvio-padrão normal, com valor atual de 87°C. Há risco iminente de falha: execute imediatamente a verificação da lubrificação e do estado dos rolamentos e avalie a parada controlada do motor. [fonte: ALT-1014]
+- Alerta moderado detectado no Motor MT-089 (Linha 5 - Compressor de Ar), registrado em 16 de agosto às 21:00. A vibração (RMS) apresentou desvio de +1,6 mm/s acima do baseline (2,2 mm/s), atingindo 3,8 mm/s nas últimas 12 horas. Recomenda-se inspeção de alinhamento e da fixação mecânica do acoplamento nas próximas horas para evitar o agravamento da condição. [fonte: ALT-1010]

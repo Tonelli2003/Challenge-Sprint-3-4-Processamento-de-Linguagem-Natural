@@ -1,0 +1,61 @@
+evento_id,motor_id,texto,categoria_real,timestamp,categoria_predita
+EVT-2051,MT-056,Equipe de campo trocou o mancal do motor MT-056 após ruído crítico identificado em campo.,manutencao_corretiva,2026-08-10 09:00:00,manutencao_corretiva
+EVT-2031,MT-089,Ciclo de produção do motor MT-089 concluído sem ocorrências.,operacao_normal,2026-08-10 10:00:00,operacao_normal
+EVT-2002,MT-023,Motor MT-023 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,2026-08-10 13:00:00,operacao_normal
+EVT-2017,MT-042,Detectado desequilíbrio de fase na alimentação elétrica do motor MT-042.,anomalia_eletrica,2026-08-10 14:30:00,anomalia_eletrica
+EVT-2046,MT-023,Motor MT-023 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,2026-08-10 19:00:00,anomalia_mecanica
+EVT-2058,MT-056,Nenhuma anomalia detectada no motor MT-056 nas últimas 24 horas.,operacao_normal,2026-08-10 20:00:00,operacao_normal
+EVT-2056,MT-089,"Inspeção periódica de vibração executada no motor MT-089, sem anomalias relevantes.",manutencao_preventiva,2026-08-10 20:00:00,manutencao_preventiva
+EVT-2032,MT-089,Detectado desequilíbrio de fase na alimentação elétrica do motor MT-089.,anomalia_eletrica,2026-08-10 20:15:00,anomalia_eletrica
+EVT-2038,MT-017,"Foi necessário trocar o cabo de alimentação do motor MT-017, que apresentou rompimento.",manutencao_corretiva,2026-08-10 22:30:00,manutencao_corretiva
+EVT-2011,MT-017,Motor MT-017 manteve desempenho normal ao longo do turno de produção.,operacao_normal,2026-08-10 23:00:00,operacao_normal
+EVT-2059,MT-042,Calibração preventiva dos sensores de temperatura do motor MT-042 concluída com sucesso.,manutencao_preventiva,2026-08-10 23:15:00,manutencao_preventiva
+EVT-2007,MT-089,Realizada lubrificação programada dos rolamentos do motor MT-089 conforme plano de manutenção.,manutencao_preventiva,2026-08-11 05:45:00,manutencao_preventiva
+EVT-2001,MT-017,Executada limpeza programada das aletas de ventilação do motor MT-017.,manutencao_preventiva,2026-08-11 08:00:00,manutencao_preventiva
+EVT-2009,MT-023,Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-023 após superaquecimento.,manutencao_corretiva,2026-08-11 13:45:00,manutencao_corretiva
+EVT-2027,MT-089,Acionada manutenção de urgência no motor MT-089 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,2026-08-11 22:45:00,manutencao_corretiva
+EVT-2053,MT-023,Realizada lubrificação programada dos rolamentos do motor MT-023 conforme plano de manutenção.,manutencao_preventiva,2026-08-12 00:45:00,manutencao_preventiva
+EVT-2015,MT-056,Motor MT-056 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,2026-08-12 01:15:00,manutencao_corretiva
+EVT-2028,MT-089,Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-089 após superaquecimento.,manutencao_corretiva,2026-08-12 03:00:00,manutencao_corretiva
+EVT-2029,MT-056,Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-056.,anomalia_eletrica,2026-08-12 08:15:00,anomalia_eletrica
+EVT-2036,MT-056,Motor MT-056 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,2026-08-12 09:30:00,manutencao_preventiva
+EVT-2014,MT-089,Troca preventiva de filtros de refrigeração do motor MT-089 conforme cronograma.,manutencao_preventiva,2026-08-12 11:30:00,manutencao_preventiva
+EVT-2018,MT-089,Motor MT-089 apresentou aumento significativo de vibração radial.,anomalia_mecanica,2026-08-12 12:30:00,anomalia_mecanica
+EVT-2039,MT-056,Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-056 após superaquecimento.,manutencao_corretiva,2026-08-12 16:15:00,manutencao_corretiva
+EVT-2012,MT-089,Realizada lubrificação programada dos rolamentos do motor MT-089 conforme plano de manutenção.,manutencao_preventiva,2026-08-12 17:00:00,manutencao_preventiva
+EVT-2020,MT-089,"Inspeção periódica de vibração executada no motor MT-089, sem anomalias relevantes.",manutencao_preventiva,2026-08-12 21:30:00,manutencao_preventiva
+EVT-2025,MT-023,Parâmetros do motor MT-023 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,2026-08-12 22:00:00,operacao_normal
+EVT-2026,MT-056,Equipe de campo trocou o mancal do motor MT-056 após ruído crítico identificado em campo.,manutencao_corretiva,2026-08-13 02:30:00,manutencao_corretiva
+EVT-2016,MT-023,Equipe de manutenção realizou checklist trimestral no motor MT-023 sem intercorrências.,manutencao_preventiva,2026-08-13 03:15:00,manutencao_preventiva
+EVT-2000,MT-042,Motor MT-042 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,2026-08-13 04:15:00,manutencao_corretiva
+EVT-2005,MT-023,Calibração preventiva dos sensores de temperatura do motor MT-023 concluída com sucesso.,manutencao_preventiva,2026-08-13 05:00:00,manutencao_preventiva
+EVT-2006,MT-023,Troca preventiva de filtros de refrigeração do motor MT-023 conforme cronograma.,manutencao_preventiva,2026-08-13 05:15:00,manutencao_preventiva
+EVT-2049,MT-023,"Inspeção periódica de vibração executada no motor MT-023, sem anomalias relevantes.",manutencao_preventiva,2026-08-13 05:45:00,manutencao_preventiva
+EVT-2041,MT-042,Realizada lubrificação programada dos rolamentos do motor MT-042 conforme plano de manutenção.,manutencao_preventiva,2026-08-13 18:00:00,manutencao_preventiva
+EVT-2047,MT-023,Motor MT-023 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,2026-08-13 20:00:00,manutencao_corretiva
+EVT-2008,MT-089,Equipe de campo trocou o mancal do motor MT-089 após ruído crítico identificado em campo.,manutencao_corretiva,2026-08-13 22:30:00,manutencao_corretiva
+EVT-2024,MT-056,Motor MT-056 apresentou aumento significativo de vibração radial.,anomalia_mecanica,2026-08-14 08:45:00,anomalia_mecanica
+EVT-2021,MT-023,Parâmetros do motor MT-023 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,2026-08-14 12:30:00,operacao_normal
+EVT-2044,MT-023,Motor MT-023 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,2026-08-14 14:15:00,manutencao_preventiva
+EVT-2045,MT-042,Motor MT-042 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,2026-08-14 20:30:00,manutencao_corretiva
+EVT-2054,MT-023,Motor MT-023 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2026-08-15 02:30:00,manutencao_corretiva
+EVT-2034,MT-017,Nenhuma anomalia detectada no motor MT-017 nas últimas 24 horas.,operacao_normal,2026-08-15 07:15:00,operacao_normal
+EVT-2033,MT-042,Motor MT-042 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,2026-08-15 10:00:00,operacao_normal
+EVT-2042,MT-017,Motor MT-017 apresentou leitura estável de temperatura e vibração.,operacao_normal,2026-08-15 10:15:00,operacao_normal
+EVT-2055,MT-056,Vibração axial do motor MT-056 ultrapassou o limite de operação segura.,anomalia_mecanica,2026-08-15 10:15:00,anomalia_mecanica
+EVT-2052,MT-017,Equipe de manutenção realizou checklist trimestral no motor MT-017 sem intercorrências.,manutencao_preventiva,2026-08-15 10:45:00,manutencao_preventiva
+EVT-2022,MT-017,Calibração preventiva dos sensores de temperatura do motor MT-017 concluída com sucesso.,manutencao_preventiva,2026-08-15 12:00:00,manutencao_preventiva
+EVT-2037,MT-089,Motor MT-089 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,2026-08-15 18:45:00,anomalia_mecanica
+EVT-2030,MT-017,Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-017.,anomalia_eletrica,2026-08-15 21:00:00,anomalia_eletrica
+EVT-2048,MT-017,"Inspeção periódica de vibração executada no motor MT-017, sem anomalias relevantes.",manutencao_preventiva,2026-08-15 23:45:00,manutencao_preventiva
+EVT-2050,MT-042,Equipe de manutenção realizou checklist trimestral no motor MT-042 sem intercorrências.,manutencao_preventiva,2026-08-16 02:00:00,manutencao_preventiva
+EVT-2043,MT-017,Motor MT-017 manteve desempenho normal ao longo do turno de produção.,operacao_normal,2026-08-16 08:45:00,operacao_normal
+EVT-2057,MT-042,Motor MT-042 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,2026-08-16 11:45:00,anomalia_eletrica
+EVT-2003,MT-017,Calibração preventiva dos sensores de temperatura do motor MT-017 concluída com sucesso.,manutencao_preventiva,2026-08-16 16:00:00,manutencao_preventiva
+EVT-2035,MT-056,Painel de comando indicou disparo do disjuntor do motor MT-056 por sobrecorrente.,anomalia_eletrica,2026-08-16 17:45:00,anomalia_eletrica
+EVT-2023,MT-042,"Foi necessário trocar o cabo de alimentação do motor MT-042, que apresentou rompimento.",manutencao_corretiva,2026-08-16 22:15:00,manutencao_corretiva
+EVT-2010,MT-056,Motor MT-056 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2026-08-16 22:30:00,manutencao_corretiva
+EVT-2040,MT-042,Motor MT-042 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,2026-08-16 23:00:00,manutencao_corretiva
+EVT-2013,MT-089,Motor MT-089 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,2026-08-17 00:30:00,anomalia_mecanica
+EVT-2019,MT-023,Equipe de manutenção realizou checklist trimestral no motor MT-023 sem intercorrências.,manutencao_preventiva,2026-08-17 02:45:00,manutencao_preventiva
+EVT-2004,MT-017,Motor MT-017 manteve desempenho normal ao longo do turno de produção.,operacao_normal,2026-08-17 04:45:00,operacao_normal

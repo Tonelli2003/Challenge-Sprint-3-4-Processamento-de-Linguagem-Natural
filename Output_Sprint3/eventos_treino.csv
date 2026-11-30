@@ -1,0 +1,326 @@
+texto,categoria,grupo
+Equipe substituiu o rolamento do motor MT-042 após falha detectada durante a operação.,manutencao_corretiva,0
+Equipe substituiu o rolamento do motor MT-017 após falha detectada durante a operação.,manutencao_corretiva,0
+Equipe substituiu o rolamento do motor MT-089 após falha detectada durante a operação.,manutencao_corretiva,0
+Equipe substituiu o rolamento do motor MT-023 após falha detectada durante a operação.,manutencao_corretiva,0
+Equipe substituiu o rolamento do motor MT-056 após falha detectada durante a operação.,manutencao_corretiva,0
+"Foi necessário trocar o cabo de alimentação do motor MT-042, que apresentou rompimento.",manutencao_corretiva,1
+"Foi necessário trocar o cabo de alimentação do motor MT-017, que apresentou rompimento.",manutencao_corretiva,1
+"Foi necessário trocar o cabo de alimentação do motor MT-089, que apresentou rompimento.",manutencao_corretiva,1
+"Foi necessário trocar o cabo de alimentação do motor MT-023, que apresentou rompimento.",manutencao_corretiva,1
+"Foi necessário trocar o cabo de alimentação do motor MT-056, que apresentou rompimento.",manutencao_corretiva,1
+Motor MT-042 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2
+Motor MT-017 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2
+Motor MT-089 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2
+Motor MT-023 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2
+Motor MT-056 parado para reparo emergencial no enrolamento do estator.,manutencao_corretiva,2
+Acionada manutenção de urgência no motor MT-042 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,3
+Acionada manutenção de urgência no motor MT-017 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,3
+Acionada manutenção de urgência no motor MT-089 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,3
+Acionada manutenção de urgência no motor MT-023 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,3
+Acionada manutenção de urgência no motor MT-056 devido a parada inesperada por sobrecorrente.,manutencao_corretiva,3
+Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-042 após superaquecimento.,manutencao_corretiva,4
+Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-017 após superaquecimento.,manutencao_corretiva,4
+Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-089 após superaquecimento.,manutencao_corretiva,4
+Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-023 após superaquecimento.,manutencao_corretiva,4
+Técnico realizou reparo corretivo no sistema de refrigeração do motor MT-056 após superaquecimento.,manutencao_corretiva,4
+Motor MT-042 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,5
+Motor MT-017 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,5
+Motor MT-089 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,5
+Motor MT-023 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,5
+Motor MT-056 retirado de operação para substituição do capacitor de partida danificado.,manutencao_corretiva,5
+Equipe de campo trocou o mancal do motor MT-042 após ruído crítico identificado em campo.,manutencao_corretiva,6
+Equipe de campo trocou o mancal do motor MT-017 após ruído crítico identificado em campo.,manutencao_corretiva,6
+Equipe de campo trocou o mancal do motor MT-089 após ruído crítico identificado em campo.,manutencao_corretiva,6
+Equipe de campo trocou o mancal do motor MT-023 após ruído crítico identificado em campo.,manutencao_corretiva,6
+Equipe de campo trocou o mancal do motor MT-056 após ruído crítico identificado em campo.,manutencao_corretiva,6
+Realizada lubrificação programada dos rolamentos do motor MT-042 conforme plano de manutenção.,manutencao_preventiva,7
+Realizada lubrificação programada dos rolamentos do motor MT-017 conforme plano de manutenção.,manutencao_preventiva,7
+Realizada lubrificação programada dos rolamentos do motor MT-089 conforme plano de manutenção.,manutencao_preventiva,7
+Realizada lubrificação programada dos rolamentos do motor MT-023 conforme plano de manutenção.,manutencao_preventiva,7
+Realizada lubrificação programada dos rolamentos do motor MT-056 conforme plano de manutenção.,manutencao_preventiva,7
+"Inspeção periódica de vibração executada no motor MT-042, sem anomalias relevantes.",manutencao_preventiva,8
+"Inspeção periódica de vibração executada no motor MT-017, sem anomalias relevantes.",manutencao_preventiva,8
+"Inspeção periódica de vibração executada no motor MT-089, sem anomalias relevantes.",manutencao_preventiva,8
+"Inspeção periódica de vibração executada no motor MT-023, sem anomalias relevantes.",manutencao_preventiva,8
+"Inspeção periódica de vibração executada no motor MT-056, sem anomalias relevantes.",manutencao_preventiva,8
+Troca preventiva de filtros de refrigeração do motor MT-042 conforme cronograma.,manutencao_preventiva,9
+Troca preventiva de filtros de refrigeração do motor MT-017 conforme cronograma.,manutencao_preventiva,9
+Troca preventiva de filtros de refrigeração do motor MT-089 conforme cronograma.,manutencao_preventiva,9
+Troca preventiva de filtros de refrigeração do motor MT-023 conforme cronograma.,manutencao_preventiva,9
+Troca preventiva de filtros de refrigeração do motor MT-056 conforme cronograma.,manutencao_preventiva,9
+Equipe de manutenção realizou checklist trimestral no motor MT-042 sem intercorrências.,manutencao_preventiva,10
+Equipe de manutenção realizou checklist trimestral no motor MT-017 sem intercorrências.,manutencao_preventiva,10
+Equipe de manutenção realizou checklist trimestral no motor MT-089 sem intercorrências.,manutencao_preventiva,10
+Equipe de manutenção realizou checklist trimestral no motor MT-023 sem intercorrências.,manutencao_preventiva,10
+Equipe de manutenção realizou checklist trimestral no motor MT-056 sem intercorrências.,manutencao_preventiva,10
+Calibração preventiva dos sensores de temperatura do motor MT-042 concluída com sucesso.,manutencao_preventiva,11
+Calibração preventiva dos sensores de temperatura do motor MT-017 concluída com sucesso.,manutencao_preventiva,11
+Calibração preventiva dos sensores de temperatura do motor MT-089 concluída com sucesso.,manutencao_preventiva,11
+Calibração preventiva dos sensores de temperatura do motor MT-023 concluída com sucesso.,manutencao_preventiva,11
+Calibração preventiva dos sensores de temperatura do motor MT-056 concluída com sucesso.,manutencao_preventiva,11
+Executada limpeza programada das aletas de ventilação do motor MT-042.,manutencao_preventiva,12
+Executada limpeza programada das aletas de ventilação do motor MT-017.,manutencao_preventiva,12
+Executada limpeza programada das aletas de ventilação do motor MT-089.,manutencao_preventiva,12
+Executada limpeza programada das aletas de ventilação do motor MT-023.,manutencao_preventiva,12
+Executada limpeza programada das aletas de ventilação do motor MT-056.,manutencao_preventiva,12
+Motor MT-042 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,13
+Motor MT-017 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,13
+Motor MT-089 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,13
+Motor MT-023 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,13
+Motor MT-056 passou por revisão preventiva anual sem apontamentos críticos.,manutencao_preventiva,13
+Motor MT-042 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,14
+Motor MT-017 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,14
+Motor MT-089 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,14
+Motor MT-023 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,14
+Motor MT-056 apresentou pico de corrente elétrica acima do limite nominal.,anomalia_eletrica,14
+Detectado desequilíbrio de fase na alimentação elétrica do motor MT-042.,anomalia_eletrica,15
+Detectado desequilíbrio de fase na alimentação elétrica do motor MT-017.,anomalia_eletrica,15
+Detectado desequilíbrio de fase na alimentação elétrica do motor MT-089.,anomalia_eletrica,15
+Detectado desequilíbrio de fase na alimentação elétrica do motor MT-023.,anomalia_eletrica,15
+Detectado desequilíbrio de fase na alimentação elétrica do motor MT-056.,anomalia_eletrica,15
+Sensor registrou queda de isolamento no enrolamento do motor MT-042.,anomalia_eletrica,16
+Sensor registrou queda de isolamento no enrolamento do motor MT-017.,anomalia_eletrica,16
+Sensor registrou queda de isolamento no enrolamento do motor MT-089.,anomalia_eletrica,16
+Sensor registrou queda de isolamento no enrolamento do motor MT-023.,anomalia_eletrica,16
+Sensor registrou queda de isolamento no enrolamento do motor MT-056.,anomalia_eletrica,16
+Motor MT-042 sofreu variação brusca de tensão durante operação contínua.,anomalia_eletrica,17
+Motor MT-017 sofreu variação brusca de tensão durante operação contínua.,anomalia_eletrica,17
+Motor MT-089 sofreu variação brusca de tensão durante operação contínua.,anomalia_eletrica,17
+Motor MT-023 sofreu variação brusca de tensão durante operação contínua.,anomalia_eletrica,17
+Motor MT-056 sofreu variação brusca de tensão durante operação contínua.,anomalia_eletrica,17
+Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-042.,anomalia_eletrica,18
+Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-017.,anomalia_eletrica,18
+Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-089.,anomalia_eletrica,18
+Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-023.,anomalia_eletrica,18
+Identificada sobrecorrente intermitente no circuito de alimentação do motor MT-056.,anomalia_eletrica,18
+"Registrado aquecimento anormal do enrolamento do motor MT-042, associado a sobrecarga elétrica.",anomalia_eletrica,19
+"Registrado aquecimento anormal do enrolamento do motor MT-017, associado a sobrecarga elétrica.",anomalia_eletrica,19
+"Registrado aquecimento anormal do enrolamento do motor MT-089, associado a sobrecarga elétrica.",anomalia_eletrica,19
+"Registrado aquecimento anormal do enrolamento do motor MT-023, associado a sobrecarga elétrica.",anomalia_eletrica,19
+"Registrado aquecimento anormal do enrolamento do motor MT-056, associado a sobrecarga elétrica.",anomalia_eletrica,19
+Painel de comando indicou disparo do disjuntor do motor MT-042 por sobrecorrente.,anomalia_eletrica,20
+Painel de comando indicou disparo do disjuntor do motor MT-017 por sobrecorrente.,anomalia_eletrica,20
+Painel de comando indicou disparo do disjuntor do motor MT-089 por sobrecorrente.,anomalia_eletrica,20
+Painel de comando indicou disparo do disjuntor do motor MT-023 por sobrecorrente.,anomalia_eletrica,20
+Painel de comando indicou disparo do disjuntor do motor MT-056 por sobrecorrente.,anomalia_eletrica,20
+Motor MT-042 apresentou aumento significativo de vibração radial.,anomalia_mecanica,21
+Motor MT-017 apresentou aumento significativo de vibração radial.,anomalia_mecanica,21
+Motor MT-089 apresentou aumento significativo de vibração radial.,anomalia_mecanica,21
+Motor MT-023 apresentou aumento significativo de vibração radial.,anomalia_mecanica,21
+Motor MT-056 apresentou aumento significativo de vibração radial.,anomalia_mecanica,21
+Ruído anormal identificado no acoplamento mecânico do motor MT-042.,anomalia_mecanica,22
+Ruído anormal identificado no acoplamento mecânico do motor MT-017.,anomalia_mecanica,22
+Ruído anormal identificado no acoplamento mecânico do motor MT-089.,anomalia_mecanica,22
+Ruído anormal identificado no acoplamento mecânico do motor MT-023.,anomalia_mecanica,22
+Ruído anormal identificado no acoplamento mecânico do motor MT-056.,anomalia_mecanica,22
+Sensor de vibração do motor MT-042 indicou possível desalinhamento do eixo.,anomalia_mecanica,23
+Sensor de vibração do motor MT-017 indicou possível desalinhamento do eixo.,anomalia_mecanica,23
+Sensor de vibração do motor MT-089 indicou possível desalinhamento do eixo.,anomalia_mecanica,23
+Sensor de vibração do motor MT-023 indicou possível desalinhamento do eixo.,anomalia_mecanica,23
+Sensor de vibração do motor MT-056 indicou possível desalinhamento do eixo.,anomalia_mecanica,23
+Motor MT-042 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,24
+Motor MT-017 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,24
+Motor MT-089 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,24
+Motor MT-023 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,24
+Motor MT-056 apresentou folga excessiva no mancal de rolamento.,anomalia_mecanica,24
+Detectado desgaste acelerado no rolamento do motor MT-042 durante inspeção.,anomalia_mecanica,25
+Detectado desgaste acelerado no rolamento do motor MT-017 durante inspeção.,anomalia_mecanica,25
+Detectado desgaste acelerado no rolamento do motor MT-089 durante inspeção.,anomalia_mecanica,25
+Detectado desgaste acelerado no rolamento do motor MT-023 durante inspeção.,anomalia_mecanica,25
+Detectado desgaste acelerado no rolamento do motor MT-056 durante inspeção.,anomalia_mecanica,25
+Vibração axial do motor MT-042 ultrapassou o limite de operação segura.,anomalia_mecanica,26
+Vibração axial do motor MT-017 ultrapassou o limite de operação segura.,anomalia_mecanica,26
+Vibração axial do motor MT-089 ultrapassou o limite de operação segura.,anomalia_mecanica,26
+Vibração axial do motor MT-023 ultrapassou o limite de operação segura.,anomalia_mecanica,26
+Vibração axial do motor MT-056 ultrapassou o limite de operação segura.,anomalia_mecanica,26
+Identificado atrito anormal na base de fixação do motor MT-042.,anomalia_mecanica,27
+Identificado atrito anormal na base de fixação do motor MT-017.,anomalia_mecanica,27
+Identificado atrito anormal na base de fixação do motor MT-089.,anomalia_mecanica,27
+Identificado atrito anormal na base de fixação do motor MT-023.,anomalia_mecanica,27
+Identificado atrito anormal na base de fixação do motor MT-056.,anomalia_mecanica,27
+Motor MT-042 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,28
+Motor MT-017 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,28
+Motor MT-089 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,28
+Motor MT-023 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,28
+Motor MT-056 operou dentro dos parâmetros nominais durante todo o turno.,operacao_normal,28
+Nenhuma anomalia detectada no motor MT-042 nas últimas 24 horas.,operacao_normal,29
+Nenhuma anomalia detectada no motor MT-017 nas últimas 24 horas.,operacao_normal,29
+Nenhuma anomalia detectada no motor MT-089 nas últimas 24 horas.,operacao_normal,29
+Nenhuma anomalia detectada no motor MT-023 nas últimas 24 horas.,operacao_normal,29
+Nenhuma anomalia detectada no motor MT-056 nas últimas 24 horas.,operacao_normal,29
+Motor MT-042 apresentou leitura estável de temperatura e vibração.,operacao_normal,30
+Motor MT-017 apresentou leitura estável de temperatura e vibração.,operacao_normal,30
+Motor MT-089 apresentou leitura estável de temperatura e vibração.,operacao_normal,30
+Motor MT-023 apresentou leitura estável de temperatura e vibração.,operacao_normal,30
+Motor MT-056 apresentou leitura estável de temperatura e vibração.,operacao_normal,30
+Ciclo de produção do motor MT-042 concluído sem ocorrências.,operacao_normal,31
+Ciclo de produção do motor MT-017 concluído sem ocorrências.,operacao_normal,31
+Ciclo de produção do motor MT-089 concluído sem ocorrências.,operacao_normal,31
+Ciclo de produção do motor MT-023 concluído sem ocorrências.,operacao_normal,31
+Ciclo de produção do motor MT-056 concluído sem ocorrências.,operacao_normal,31
+Parâmetros do motor MT-042 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,32
+Parâmetros do motor MT-017 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,32
+Parâmetros do motor MT-089 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,32
+Parâmetros do motor MT-023 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,32
+Parâmetros do motor MT-056 permaneceram estáveis durante monitoramento contínuo.,operacao_normal,32
+Motor MT-042 manteve desempenho normal ao longo do turno de produção.,operacao_normal,33
+Motor MT-017 manteve desempenho normal ao longo do turno de produção.,operacao_normal,33
+Motor MT-089 manteve desempenho normal ao longo do turno de produção.,operacao_normal,33
+Motor MT-023 manteve desempenho normal ao longo do turno de produção.,operacao_normal,33
+Motor MT-056 manteve desempenho normal ao longo do turno de produção.,operacao_normal,33
+Sensores do motor MT-042 não registraram nenhum desvio relevante no período.,operacao_normal,34
+Sensores do motor MT-017 não registraram nenhum desvio relevante no período.,operacao_normal,34
+Sensores do motor MT-089 não registraram nenhum desvio relevante no período.,operacao_normal,34
+Sensores do motor MT-023 não registraram nenhum desvio relevante no período.,operacao_normal,34
+Sensores do motor MT-056 não registraram nenhum desvio relevante no período.,operacao_normal,34
+O motor MT-042 travou e a equipe precisou desmontar para recuperar o funcionamento.,manutencao_corretiva,35
+O motor MT-017 travou e a equipe precisou desmontar para recuperar o funcionamento.,manutencao_corretiva,35
+O motor MT-089 travou e a equipe precisou desmontar para recuperar o funcionamento.,manutencao_corretiva,35
+O motor MT-023 travou e a equipe precisou desmontar para recuperar o funcionamento.,manutencao_corretiva,35
+O motor MT-056 travou e a equipe precisou desmontar para recuperar o funcionamento.,manutencao_corretiva,35
+"Feita a troca às pressas do retentor vazando do motor MT-042, que estava fora de serviço.",manutencao_corretiva,36
+"Feita a troca às pressas do retentor vazando do motor MT-017, que estava fora de serviço.",manutencao_corretiva,36
+"Feita a troca às pressas do retentor vazando do motor MT-089, que estava fora de serviço.",manutencao_corretiva,36
+"Feita a troca às pressas do retentor vazando do motor MT-023, que estava fora de serviço.",manutencao_corretiva,36
+"Feita a troca às pressas do retentor vazando do motor MT-056, que estava fora de serviço.",manutencao_corretiva,36
+Motor MT-042 enviado à oficina externa para recuperação do rotor após a avaria.,manutencao_corretiva,37
+Motor MT-017 enviado à oficina externa para recuperação do rotor após a avaria.,manutencao_corretiva,37
+Motor MT-089 enviado à oficina externa para recuperação do rotor após a avaria.,manutencao_corretiva,37
+Motor MT-023 enviado à oficina externa para recuperação do rotor após a avaria.,manutencao_corretiva,37
+Motor MT-056 enviado à oficina externa para recuperação do rotor após a avaria.,manutencao_corretiva,37
+Intervenção não programada no motor MT-042 para corrigir o defeito que parou a máquina.,manutencao_corretiva,38
+Intervenção não programada no motor MT-017 para corrigir o defeito que parou a máquina.,manutencao_corretiva,38
+Intervenção não programada no motor MT-089 para corrigir o defeito que parou a máquina.,manutencao_corretiva,38
+Intervenção não programada no motor MT-023 para corrigir o defeito que parou a máquina.,manutencao_corretiva,38
+Intervenção não programada no motor MT-056 para corrigir o defeito que parou a máquina.,manutencao_corretiva,38
+Trocado o terminal derretido na alimentação do motor MT-042 após a pane de ontem.,manutencao_corretiva,39
+Trocado o terminal derretido na alimentação do motor MT-017 após a pane de ontem.,manutencao_corretiva,39
+Trocado o terminal derretido na alimentação do motor MT-089 após a pane de ontem.,manutencao_corretiva,39
+Trocado o terminal derretido na alimentação do motor MT-023 após a pane de ontem.,manutencao_corretiva,39
+Trocado o terminal derretido na alimentação do motor MT-056 após a pane de ontem.,manutencao_corretiva,39
+Motor MT-042 só retornou à produção depois de substituída a chaveta rompida.,manutencao_corretiva,40
+Motor MT-017 só retornou à produção depois de substituída a chaveta rompida.,manutencao_corretiva,40
+Motor MT-089 só retornou à produção depois de substituída a chaveta rompida.,manutencao_corretiva,40
+Motor MT-023 só retornou à produção depois de substituída a chaveta rompida.,manutencao_corretiva,40
+Motor MT-056 só retornou à produção depois de substituída a chaveta rompida.,manutencao_corretiva,40
+Inspeção de rotina do motor MT-042 feita dentro do prazo do plano de confiabilidade.,manutencao_preventiva,41
+Inspeção de rotina do motor MT-017 feita dentro do prazo do plano de confiabilidade.,manutencao_preventiva,41
+Inspeção de rotina do motor MT-089 feita dentro do prazo do plano de confiabilidade.,manutencao_preventiva,41
+Inspeção de rotina do motor MT-023 feita dentro do prazo do plano de confiabilidade.,manutencao_preventiva,41
+Inspeção de rotina do motor MT-056 feita dentro do prazo do plano de confiabilidade.,manutencao_preventiva,41
+Limpeza agendada da carcaça e das aletas do motor MT-042 conforme procedimento.,manutencao_preventiva,42
+Limpeza agendada da carcaça e das aletas do motor MT-017 conforme procedimento.,manutencao_preventiva,42
+Limpeza agendada da carcaça e das aletas do motor MT-089 conforme procedimento.,manutencao_preventiva,42
+Limpeza agendada da carcaça e das aletas do motor MT-023 conforme procedimento.,manutencao_preventiva,42
+Limpeza agendada da carcaça e das aletas do motor MT-056 conforme procedimento.,manutencao_preventiva,42
+Checagem programada do aperto dos terminais do motor MT-042 sem achados.,manutencao_preventiva,43
+Checagem programada do aperto dos terminais do motor MT-017 sem achados.,manutencao_preventiva,43
+Checagem programada do aperto dos terminais do motor MT-089 sem achados.,manutencao_preventiva,43
+Checagem programada do aperto dos terminais do motor MT-023 sem achados.,manutencao_preventiva,43
+Checagem programada do aperto dos terminais do motor MT-056 sem achados.,manutencao_preventiva,43
+Ordem de manutenção periódica do motor MT-042 encerrada no sistema CMMS.,manutencao_preventiva,44
+Ordem de manutenção periódica do motor MT-017 encerrada no sistema CMMS.,manutencao_preventiva,44
+Ordem de manutenção periódica do motor MT-089 encerrada no sistema CMMS.,manutencao_preventiva,44
+Ordem de manutenção periódica do motor MT-023 encerrada no sistema CMMS.,manutencao_preventiva,44
+Ordem de manutenção periódica do motor MT-056 encerrada no sistema CMMS.,manutencao_preventiva,44
+Lubrificação planejada do motor MT-042 executada na semana prevista do cronograma.,manutencao_preventiva,45
+Lubrificação planejada do motor MT-017 executada na semana prevista do cronograma.,manutencao_preventiva,45
+Lubrificação planejada do motor MT-089 executada na semana prevista do cronograma.,manutencao_preventiva,45
+Lubrificação planejada do motor MT-023 executada na semana prevista do cronograma.,manutencao_preventiva,45
+Lubrificação planejada do motor MT-056 executada na semana prevista do cronograma.,manutencao_preventiva,45
+"Revisão anual do motor MT-042 cumprida, laudo arquivado para histórico.",manutencao_preventiva,46
+"Revisão anual do motor MT-017 cumprida, laudo arquivado para histórico.",manutencao_preventiva,46
+"Revisão anual do motor MT-089 cumprida, laudo arquivado para histórico.",manutencao_preventiva,46
+"Revisão anual do motor MT-023 cumprida, laudo arquivado para histórico.",manutencao_preventiva,46
+"Revisão anual do motor MT-056 cumprida, laudo arquivado para histórico.",manutencao_preventiva,46
+Tensão entre fases do motor MT-042 medida fora da faixa permitida.,anomalia_eletrica,47
+Tensão entre fases do motor MT-017 medida fora da faixa permitida.,anomalia_eletrica,47
+Tensão entre fases do motor MT-089 medida fora da faixa permitida.,anomalia_eletrica,47
+Tensão entre fases do motor MT-023 medida fora da faixa permitida.,anomalia_eletrica,47
+Tensão entre fases do motor MT-056 medida fora da faixa permitida.,anomalia_eletrica,47
+Disjuntor geral que alimenta o motor MT-042 abriu duas vezes por excesso de corrente.,anomalia_eletrica,48
+Disjuntor geral que alimenta o motor MT-017 abriu duas vezes por excesso de corrente.,anomalia_eletrica,48
+Disjuntor geral que alimenta o motor MT-089 abriu duas vezes por excesso de corrente.,anomalia_eletrica,48
+Disjuntor geral que alimenta o motor MT-023 abriu duas vezes por excesso de corrente.,anomalia_eletrica,48
+Disjuntor geral que alimenta o motor MT-056 abriu duas vezes por excesso de corrente.,anomalia_eletrica,48
+Fuga à terra identificada no circuito do motor MT-042.,anomalia_eletrica,49
+Fuga à terra identificada no circuito do motor MT-017.,anomalia_eletrica,49
+Fuga à terra identificada no circuito do motor MT-089.,anomalia_eletrica,49
+Fuga à terra identificada no circuito do motor MT-023.,anomalia_eletrica,49
+Fuga à terra identificada no circuito do motor MT-056.,anomalia_eletrica,49
+Inversor do motor MT-042 registrou falha de sobretensão no barramento.,anomalia_eletrica,50
+Inversor do motor MT-017 registrou falha de sobretensão no barramento.,anomalia_eletrica,50
+Inversor do motor MT-089 registrou falha de sobretensão no barramento.,anomalia_eletrica,50
+Inversor do motor MT-023 registrou falha de sobretensão no barramento.,anomalia_eletrica,50
+Inversor do motor MT-056 registrou falha de sobretensão no barramento.,anomalia_eletrica,50
+Harmônicas elevadas medidas na alimentação do motor MT-042.,anomalia_eletrica,51
+Harmônicas elevadas medidas na alimentação do motor MT-017.,anomalia_eletrica,51
+Harmônicas elevadas medidas na alimentação do motor MT-089.,anomalia_eletrica,51
+Harmônicas elevadas medidas na alimentação do motor MT-023.,anomalia_eletrica,51
+Harmônicas elevadas medidas na alimentação do motor MT-056.,anomalia_eletrica,51
+Motor MT-042 partiu com corrente muito alta e acionou a proteção do painel.,anomalia_eletrica,52
+Motor MT-017 partiu com corrente muito alta e acionou a proteção do painel.,anomalia_eletrica,52
+Motor MT-089 partiu com corrente muito alta e acionou a proteção do painel.,anomalia_eletrica,52
+Motor MT-023 partiu com corrente muito alta e acionou a proteção do painel.,anomalia_eletrica,52
+Motor MT-056 partiu com corrente muito alta e acionou a proteção do painel.,anomalia_eletrica,52
+Rolamento do motor MT-042 com ruído de esferas e aquecimento localizado.,anomalia_mecanica,53
+Rolamento do motor MT-017 com ruído de esferas e aquecimento localizado.,anomalia_mecanica,53
+Rolamento do motor MT-089 com ruído de esferas e aquecimento localizado.,anomalia_mecanica,53
+Rolamento do motor MT-023 com ruído de esferas e aquecimento localizado.,anomalia_mecanica,53
+Rolamento do motor MT-056 com ruído de esferas e aquecimento localizado.,anomalia_mecanica,53
+Espectro de vibração do motor MT-042 indica desbalanceamento do rotor.,anomalia_mecanica,54
+Espectro de vibração do motor MT-017 indica desbalanceamento do rotor.,anomalia_mecanica,54
+Espectro de vibração do motor MT-089 indica desbalanceamento do rotor.,anomalia_mecanica,54
+Espectro de vibração do motor MT-023 indica desbalanceamento do rotor.,anomalia_mecanica,54
+Espectro de vibração do motor MT-056 indica desbalanceamento do rotor.,anomalia_mecanica,54
+Desalinhamento entre o motor MT-042 e a bomba identificado pelo relógio comparador.,anomalia_mecanica,55
+Desalinhamento entre o motor MT-017 e a bomba identificado pelo relógio comparador.,anomalia_mecanica,55
+Desalinhamento entre o motor MT-089 e a bomba identificado pelo relógio comparador.,anomalia_mecanica,55
+Desalinhamento entre o motor MT-023 e a bomba identificado pelo relógio comparador.,anomalia_mecanica,55
+Desalinhamento entre o motor MT-056 e a bomba identificado pelo relógio comparador.,anomalia_mecanica,55
+Ventoinha do motor MT-042 raspando na tampa defletora.,anomalia_mecanica,56
+Ventoinha do motor MT-017 raspando na tampa defletora.,anomalia_mecanica,56
+Ventoinha do motor MT-089 raspando na tampa defletora.,anomalia_mecanica,56
+Ventoinha do motor MT-023 raspando na tampa defletora.,anomalia_mecanica,56
+Ventoinha do motor MT-056 raspando na tampa defletora.,anomalia_mecanica,56
+Folga axial excessiva no eixo do motor MT-042 percebida ao girar com a mão.,anomalia_mecanica,57
+Folga axial excessiva no eixo do motor MT-017 percebida ao girar com a mão.,anomalia_mecanica,57
+Folga axial excessiva no eixo do motor MT-089 percebida ao girar com a mão.,anomalia_mecanica,57
+Folga axial excessiva no eixo do motor MT-023 percebida ao girar com a mão.,anomalia_mecanica,57
+Folga axial excessiva no eixo do motor MT-056 percebida ao girar com a mão.,anomalia_mecanica,57
+Trepidação na estrutura onde o motor MT-042 está fixado.,anomalia_mecanica,58
+Trepidação na estrutura onde o motor MT-017 está fixado.,anomalia_mecanica,58
+Trepidação na estrutura onde o motor MT-089 está fixado.,anomalia_mecanica,58
+Trepidação na estrutura onde o motor MT-023 está fixado.,anomalia_mecanica,58
+Trepidação na estrutura onde o motor MT-056 está fixado.,anomalia_mecanica,58
+O motor MT-042 manteve o desempenho esperado em toda a jornada.,operacao_normal,59
+O motor MT-017 manteve o desempenho esperado em toda a jornada.,operacao_normal,59
+O motor MT-089 manteve o desempenho esperado em toda a jornada.,operacao_normal,59
+O motor MT-023 manteve o desempenho esperado em toda a jornada.,operacao_normal,59
+O motor MT-056 manteve o desempenho esperado em toda a jornada.,operacao_normal,59
+Monitoramento do motor MT-042 sem desvios relevantes nas últimas horas.,operacao_normal,60
+Monitoramento do motor MT-017 sem desvios relevantes nas últimas horas.,operacao_normal,60
+Monitoramento do motor MT-089 sem desvios relevantes nas últimas horas.,operacao_normal,60
+Monitoramento do motor MT-023 sem desvios relevantes nas últimas horas.,operacao_normal,60
+Monitoramento do motor MT-056 sem desvios relevantes nas últimas horas.,operacao_normal,60
+"Motor MT-042 operando estável, sem necessidade de intervenção.",operacao_normal,61
+"Motor MT-017 operando estável, sem necessidade de intervenção.",operacao_normal,61
+"Motor MT-089 operando estável, sem necessidade de intervenção.",operacao_normal,61
+"Motor MT-023 operando estável, sem necessidade de intervenção.",operacao_normal,61
+"Motor MT-056 operando estável, sem necessidade de intervenção.",operacao_normal,61
+Turno encerrado sem qualquer alarme associado ao motor MT-042.,operacao_normal,62
+Turno encerrado sem qualquer alarme associado ao motor MT-017.,operacao_normal,62
+Turno encerrado sem qualquer alarme associado ao motor MT-089.,operacao_normal,62
+Turno encerrado sem qualquer alarme associado ao motor MT-023.,operacao_normal,62
+Turno encerrado sem qualquer alarme associado ao motor MT-056.,operacao_normal,62
+Valores de processo do motor MT-042 coerentes com o histórico normal.,operacao_normal,63
+Valores de processo do motor MT-017 coerentes com o histórico normal.,operacao_normal,63
+Valores de processo do motor MT-089 coerentes com o histórico normal.,operacao_normal,63
+Valores de processo do motor MT-023 coerentes com o histórico normal.,operacao_normal,63
+Valores de processo do motor MT-056 coerentes com o histórico normal.,operacao_normal,63
+Motor MT-042 funcionou sem falhas durante o lote de produção.,operacao_normal,64
+Motor MT-017 funcionou sem falhas durante o lote de produção.,operacao_normal,64
+Motor MT-089 funcionou sem falhas durante o lote de produção.,operacao_normal,64
+Motor MT-023 funcionou sem falhas durante o lote de produção.,operacao_normal,64
+Motor MT-056 funcionou sem falhas durante o lote de produção.,operacao_normal,64
